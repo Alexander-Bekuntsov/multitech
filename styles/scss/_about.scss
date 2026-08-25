@@ -1,0 +1,283 @@
+.about {
+    margin-top: 195px;
+
+    @media screen and (max-width: $container-widht) {
+        margin-top: 60px;
+    }
+
+    @media screen and (max-width: $breakPoint768) {
+        margin-top: 130px;
+    }
+
+    &__title-group {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 90px;
+
+        @media screen and (max-width: $breakPoint768) {
+            margin-top: 32px;
+        }
+
+        &.ta-right {
+            text-align: right;
+
+            @media screen and (max-width: $breakPoint768) {
+                text-align: left;
+            }
+        }
+    }
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 64px;
+        line-height: 130%;
+        color: $dark;
+
+        @media screen and (max-width: $breakPoint768) {
+            font-size: 32px;
+            line-height: 130%;
+        }
+    }
+
+    &__subtitle {
+        font-style: normal;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 130%;
+        color: $gray;
+
+        @media screen and (max-width: $breakPoint768) {
+            font-size: 18px;
+            line-height: 130%;
+        }
+    }
+
+    &__slider {
+        display: flex;
+        align-items: flex-start;
+        gap: 81.86px;
+        margin-top: 64px;
+        width: 100%;
+
+        @media screen and (max-width: $breakPoint768) {
+            margin-top: 32px;
+        }
+
+        &#slider1 .about__slider-content {
+            img {
+                height: 555px;
+            }
+        }
+
+        &#slider2 .about__slider-content {
+            img {
+                height: 411px;
+            }
+        }
+
+        &.mini {
+            margin-bottom: 90px;
+
+            @media screen and (max-width: $breakPoint768) {
+                margin-bottom: 0;
+            }
+
+            .about__slider-controls {
+                height: 241.39px;
+                margin: 0;
+            }
+
+            .about__slider-content-item {
+                min-width: 360px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    min-width: 211.35px;
+                }
+
+                img {
+                    height: 411px;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        min-width: 296px;
+                        height: 241.39px;
+                    }
+                }
+            }
+        }
+
+        &-controls {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            gap: 37.44px;
+            margin: auto 0;
+
+            @media screen and (max-width: $breakPoint768) {
+                display: none;
+            }
+
+            button {
+                background-color: #00000000;
+                transition: 0.3s;
+                height: max-content;
+
+                &:hover {
+                    transform: scale(01.1);
+                }
+
+                &:active {
+                    transform: scale(0.9);
+                }
+            }
+        }
+
+        &-content {
+            display: flex;
+            overflow-x: auto;
+            gap: 20px;
+            user-select: auto;
+
+            @media screen and (max-width: $breakPoint768) {
+                gap: 9px;
+            }
+
+            &::-webkit-scrollbar {
+                width: 0;
+            }
+
+            &-item {
+                position: relative;
+                min-width: 740px;
+                border-radius: 16px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    min-width: 296px;
+                }
+
+                &-content {
+                    background: radial-gradient(
+                        103.67% 312.59% at 100% -2.67%,
+                        #ffc200 0%,
+                        #f5050e 37.66%,
+                        #215ee6 100%
+                    );
+                    padding: 2px;
+                    border-radius: 16px;
+                }
+
+                &-image {
+                    position: relative;
+                    border-radius: 16px;
+                    height: 100%;
+                    overflow: hidden;
+                }
+
+                &-group {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px;
+                    margin-top: 40px;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        margin-top: 23.61px;
+                        gap: 14px;
+                    }
+                }
+
+                &-title {
+                    font-style: normal;
+                    font-weight: 600;
+                    font-size: 18px;
+                    line-height: 130%;
+                    color: $gray;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        font-size: 14px;
+                        line-height: 130%;
+                    }
+                }
+
+                &-subtitle {
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 130%;
+                    color: $gray;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        font-size: 12px;
+                        line-height: 130%;
+                    }
+                }
+            }
+
+            img {
+                width: 100%;
+                height: calc(100% + 3px);
+                border-radius: 16px;
+                transform: scale(1.1);
+                object-fit: cover;
+
+                @media screen and (max-width: $breakPoint768) {
+                    height: 222px !important;
+                }
+            }
+        }
+    }
+
+    &__group {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 64px;
+
+        @media screen and (max-width: $breakPoint768) {
+            margin-top: 32px;
+        }
+
+        &-item {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+
+            @media screen and (max-width: $breakPoint768) {
+                width: 154px;
+            }
+
+            &-title {
+                font-family: "Druk";
+                font-style: normal;
+                font-weight: 500;
+                font-size: 96px;
+                line-height: 117px;
+                background: radial-gradient(103.67% 312.59% at 100% -2.67%, #ffc200 0%, #f5050e 37.66%, #215ee6 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                user-select: none;
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-size: 32px;
+                    line-height: 39px;
+                }
+            }
+
+            &-subtitle {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 18px;
+                line-height: 130%;
+                color: $gray;
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-size: 12px;
+                    line-height: 130%;
+                }
+            }
+        }
+    }
+}

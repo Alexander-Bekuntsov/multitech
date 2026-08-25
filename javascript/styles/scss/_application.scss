@@ -1,0 +1,251 @@
+.application {
+    position: relative;
+    padding: 90px 0 96px 0;
+    overflow: hidden;
+
+    &.p-none {
+        padding-top: 0;
+    }
+
+    @media screen and (max-width: $breakPoint576) {
+        padding: 48px 0 55px 0;
+    }
+
+    .container {
+        position: relative;
+    }
+
+    .flex {
+        position: relative;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+
+        @media screen and (max-width: $breakPoint1200) {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    &__container {
+        @media screen and (max-width: $breakPoint1200) {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 24px;
+
+        * {
+            word-break: break-all;
+        }
+
+        a {
+            text-decoration: none;
+            text-transform: none;
+            transition: 0.2s;
+            word-break: break-all;
+
+            @media screen and (max-width: $breakPoint768) {
+                font-size: 22px;
+                line-height: 130%;
+            }
+
+            &:hover {
+                color: $primary;
+            }
+        }
+    }
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 36px;
+        line-height: 130%;
+        text-transform: uppercase;
+        color: $dark;
+
+        width: 100%;
+        max-width: 604px;
+    }
+
+    &__subtitle {
+        display: none;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 130%;
+        margin-top: -10px;
+        color: $gray;
+        width: 100%;
+
+        @media screen and (max-width: $breakPoint768) {
+            display: block;
+        }
+    }
+
+    &__about {
+        margin-top: 16px;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 130%;
+        color: $gray;
+
+        width: 100%;
+        max-width: 707px;
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        margin-top: 55px;
+        width: 100%;
+
+        @media screen and (max-width: $breakPoint576) {
+            margin-top: 32px;
+        }
+
+        &.placeholder-light {
+            input {
+                &::placeholder {
+                    color: #737373;
+                }
+            }
+        }
+
+        &-item {
+            display: flex;
+            gap: 27px;
+            width: 100%;
+            max-width: 750px;
+
+            @media screen and (max-width: $breakPoint992) {
+                flex-direction: column;
+            }
+
+            input {
+                padding-bottom: 24px;
+                border-bottom: 1px solid $lightgray;
+                width: 100%;
+
+                font-family: "Inter";
+                font-style: normal;
+                font-weight: 400;
+                font-size: 24px;
+                line-height: 130%;
+                transition: 0.2s;
+
+                @media screen and (max-width: $breakPoint576) {
+                    font-size: 18px;
+                    line-height: 130%;
+                }
+
+                &::placeholder {
+                    color: $dark;
+                }
+
+                &:focus {
+                    border-color: #a9a9a9;
+                }
+            }
+        }
+    }
+
+    &__send {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        margin-top: 40px;
+        width: 100%;
+        max-width: 750px;
+
+        @media screen and (max-width: $breakPoint576) {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
+            margin-top: 18px;
+        }
+
+        .checkbox {
+            label {
+                span {
+                    width: 303px;
+                }
+            }
+        }
+
+        .btn {
+            width: 232px;
+        }
+    }
+
+    &__particles {
+        position: absolute;
+
+        top: 0;
+        right: 42px;
+
+        width: 652px;
+        height: 417px;
+
+        background-image: url(/images/photos/services/particles.svg);
+        background-repeat: no-repeat;
+        transition: 0.1s;
+
+        @media screen and (max-width: $container-widht) {
+            right: -400px;
+        }
+
+        @media screen and (max-width: $breakPoint992) {
+            right: -600px;
+        }
+    }
+
+    &__map {
+        padding-left: 70px;
+
+        @media screen and (max-width: $breakPoint1200) {
+            padding: 0;
+            width: 100%;
+            margin-top: 32px;
+        }
+
+        &.dekstop {
+            display: block;
+
+            @media screen and (max-width: $breakPoint768) {
+                display: none;
+            }
+        }
+
+        &.mobile {
+            display: none;
+
+            img {
+                width: calc(100vw - 40px);
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                display: block;
+            }
+        }
+
+        img {
+            width: 100%;
+            max-width: 612px;
+            height: 687px;
+
+            @media screen and (max-width: $breakPoint1200) {
+                max-width: 100%0;
+                height: max-content;
+            }
+        }
+    }
+}

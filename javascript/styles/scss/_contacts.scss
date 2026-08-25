@@ -1,0 +1,51 @@
+.contacts {
+    padding-top: 195px;
+
+    @media screen and (max-width: $breakPoint768) {
+        padding-top: 155px;
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-bottom: -7px;
+    }
+
+    &__title {
+        font-family: 'Druk';
+        font-style: normal;
+        font-weight: 500;
+        font-size: 36px;
+        line-height: 130%;
+        color: $dark;
+
+        @media screen and (max-width: $breakPoint768) {
+            font-size: 32px;
+            line-height: 130%;
+        }
+    }
+
+    &__subtitle {
+        font-style: normal;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 130%;  
+        color: $gray;
+
+        @media screen and (max-width: $breakPoint768) {
+            font-size: 18px;
+            line-height: 130%;
+        }
+    }
+
+    .footer {
+        &__line {
+            display: none;
+
+            @media screen and (max-width: $breakPoint768) {
+                display: block;
+            }
+        }
+    }
+}

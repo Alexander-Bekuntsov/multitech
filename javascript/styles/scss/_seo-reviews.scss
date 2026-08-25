@@ -1,0 +1,210 @@
+.seo-reviews {
+    margin-top: 7.81vw;
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 1.67vw;
+        line-height: 143.5%;
+        text-align: center;
+        color: $dark;
+    }
+
+    &__group {
+        display: flex;
+        justify-content: center;
+        gap: 1.04vw;
+        margin-top: 2.76vw;
+
+        .slick-slide {
+            margin-right: 20px;
+        }
+    }
+
+    &__item {
+        position: relative;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 1.04vw !important;
+        padding: 1.3vw !important;
+        width: 25.36vw !important;
+        background: $white;
+        box-shadow: 0px 2px 20px rgba(0, 0, 0, 0.07);
+        border-radius: 20px;
+
+        &-text {
+            font-style: normal;
+            font-weight: 500;
+            font-size: 1.04vw;
+            line-height: 130%;
+            color: $dark;
+            margin-bottom: 3.39vw;
+        }
+
+        &-line {
+            position: absolute;
+            bottom: 5.47vw;
+            left: 1.04vw;
+
+            background: radial-gradient(103.67% 312.59% at 100% -2.67%, #ffc200 0%, #f5050e 37.66%, #215ee6 100%);
+            width: calc(100% - (1.04vw * 2));
+            height: 1px;
+            opacity: 0.2;
+        }
+
+        &-persone {
+            position: absolute;
+            bottom: 1.3vw;
+            left: 1.04vw;
+
+            display: flex;
+            align-items: center;
+            gap: 0.52vw;
+
+            &-image {
+                img {
+                    width: 3.13vw;
+                    height: 3.13vw;
+                    object-fit: cover;
+                }
+            }
+
+            &-title {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 0.83vw;
+                line-height: 130%;
+                color: $dark;
+                margin-bottom: 0.1vw;
+            }
+
+            &-about {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 0.63vw;
+                line-height: 130%;
+                color: #616161;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint992) {
+    .seo-reviews {
+        margin-top: 15.12vw;
+
+        &__title {
+            font-size: 3.23vw;
+        }
+
+        &__group {
+            display: block;
+            margin-top: 8.33vw;
+            width: 100%;
+
+            .slick-slide {
+                margin-right: 10px;
+            }
+        }
+
+        &__item {
+            gap: 2.02vw !important;
+            padding: 2.52vw !important;
+            width: calc(50vw - (2.52vw * 2)) !important;
+
+            &-text {
+                font-size: 2.02vw;
+                margin-bottom: 6.52vw;
+            }
+
+            &-line {
+                left: 2.01vw;
+                bottom: 10.53vw;
+                width: calc(100% - (2.01vw * 2));
+            }
+
+            &-persone {
+                bottom: 2.51vw;
+                left: 2.01vw;
+                gap: 1.01vw;
+
+                &-image {
+                    img {
+                        width: 6.05vw;
+                        height: 6.05vw;
+                    }
+                }
+
+                &-title {
+                    font-size: 1.61vw;
+                    margin-bottom: 0.2vw;
+                }
+
+                &-about {
+                    font-size: 1.21vw;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint576) {
+    .seo-reviews {
+        margin-top: 22.22vw;
+
+        &__title {
+            font-size: 6.11vw;
+            text-align: left;
+        }
+
+        &__group {
+            display: block;
+            margin-top: 8.33vw;
+
+            .slick-slide {
+                margin-right: 10px;
+            }
+        }
+
+        &__item {
+            gap: 4.17vw !important;
+            padding: 5.56vw !important;
+            width: 100% !important;
+            box-sizing: border-box;
+
+            &-text {
+                font-size: 4.44vw;
+                margin-bottom: 16.67vw;
+            }
+
+            &-line {
+                left: 5.13vw;
+                bottom: 26.92vw;
+                width: calc(100% - (5.13vw * 2));
+            }
+
+            &-persone {
+                bottom: 6.41vw;
+                left: 5.13vw;
+                gap: 2.78vw;
+
+                &-image {
+                    img {
+                        width: 16.67vw;
+                        height: 16.67vw;
+                    }
+                }
+
+                &-title {
+                    font-size: 4.44vw;
+                    margin-bottom: 0.56vw;
+                }
+
+                &-about {
+                    font-size: 3.33vw;
+                }
+            }
+        }
+    }
+}

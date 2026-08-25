@@ -1,0 +1,137 @@
+.slider {
+    width: 100%;
+    margin: 62px 0 61px 0;
+
+    @media screen and (max-width: $breakPoint768) {
+        margin: 50px 0 63px 0;
+    }
+
+    &__item {
+        position: relative;
+        width: 100%;
+        background: #f5f5f5;
+        box-shadow: -30px 85px 36px rgba(0, 0, 0, 0.01), -17px 48px 30px rgba(0, 0, 0, 0.05),
+            -7px 21px 23px rgba(0, 0, 0, 0.09), -2px 5px 12px rgba(0, 0, 0, 0.1), 0px 0px 0px rgba(0, 0, 0, 0.1);
+        border-radius: 20px;
+        padding: 53px 84px;
+        min-height: 527px;
+        overflow: hidden;
+
+        @media screen and (max-width: $breakPoint1400) {
+            display: flex;
+            flex-direction: column;
+        }
+
+        @media screen and (max-width: $breakPoint768) {
+            padding: 40px 20px 52.84px 20px;
+            min-height: 546px;
+        }
+
+        &-title {
+            position: relative;
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 32px;
+            line-height: 39px;
+            color: $dark;
+            z-index: 1;
+
+            &.c-white {
+                color: $white;
+            }
+
+            &.logo {
+                font-weight: 500;
+                font-size: 32px;
+                line-height: 39px;
+
+                b {
+                    font-family: "Druk";
+                    font-weight: 500;
+                    font-size: 32px;
+                    line-height: 39px;
+                    color: #215ee6;
+                }
+            }
+        }
+
+        &-about {
+            position: relative;
+            font-family: "Inter";
+            font-style: normal;
+            font-weight: 400;
+            font-size: 36px;
+            line-height: 44px;
+            margin-top: 39px;
+            color: $dark;
+
+            width: 100%;
+            max-width: 773px;
+            z-index: 1;
+
+            &.c-white {
+                color: $white;
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 24px;
+                margin-top: 20px;
+            }
+        }
+
+        button,
+        .btn {
+            position: relative;
+            margin-top: 32px;
+            z-index: 1;
+
+            &.btn-primary {
+                &:hover {
+                    background-color: #00000000;
+                }
+            }
+        }
+
+        &-image {
+            position: absolute;
+            top: 73px;
+            right: 60px;
+            z-index: 1;
+
+            @media screen and (max-width: $breakPoint1400) {
+                position: static;
+                display: none;
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                display: block;
+                margin-top: 6px;
+            }
+
+            img {
+                width: auto;
+                height: auto;
+                
+                @media screen and (max-width: $breakPoint768) {
+                    width: 100%;
+                }
+            }
+        }
+
+        &-background {
+            position: absolute;
+            pointer-events: none;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 100%;
+            transform: scale(1.1);
+            z-index: 0;
+        }
+    }
+}

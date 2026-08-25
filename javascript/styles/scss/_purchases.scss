@@ -1,0 +1,222 @@
+.purchases {
+    background: #215ee6;
+    padding: 70px 0 129px 0;
+
+    * {
+        &::selection {
+            background: #326ff3;
+        }
+    }
+
+    @media screen and (max-width: $breakPoint768) {
+        padding: 0 16px;
+    }
+
+    .container {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+
+        @media screen and (max-width: $breakPoint1200) {
+            flex-direction: column;
+            gap: 50px;
+        }
+
+        @media screen and (max-width: $breakPoint768) {
+            padding: 45px 0 135px 0;
+            gap: 35px;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+
+            bottom: -130px;
+            left: calc(117px - 39px);
+
+            width: 233.24px;
+            height: 233.24px;
+
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='257' height='242' viewBox='0 0 257 242' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg opacity='0.4'%3e%3cpath fill-rule='evenodd' clip-rule='evenodd' d='M127.134 75.6604C86.7792 81.6163 85.7972 81.7987 80.8435 85.1824C60.5894 98.9177 67.4481 130.468 90.1495 128.028C96.7766 127.316 97.6602 124.062 91.4185 123.346C74.7994 121.433 76.7888 97.6393 83.191 91.2491C88.3372 86.0724 110.861 83.42 155.352 77.945C174.82 75.544 182.176 110.278 158.604 112.503L148.836 113.398C131.52 115.028 99.2344 121.504 97.4668 123.697C94.3394 127.578 140.585 123.378 159.925 119.065C192.594 111.855 183.153 71.335 158.835 71.6369C153.233 71.8537 144.209 73.2089 127.134 75.6604ZM89.6016 92.1013C77.8714 97.6771 80.8274 118.011 93.4901 118.961C111.524 120.414 121.4 103.324 108.492 92.9217C103.936 89.2505 99.4233 92.4326 103.334 96.5584C110.373 103.97 103.501 116.036 94.5649 111.757C88.3065 108.731 89.3739 94.2827 95.9251 93.5786C97.4487 93.4149 97.962 91.7417 96.6615 91.1109C95.2763 90.4123 92.3898 90.7994 89.6016 92.1013ZM129.699 129.634C98.7268 133.271 96.771 133.712 86.9266 139.625C68.2468 150.803 73.0553 178.335 94.6788 183.794C106.167 186.721 165.539 177.025 162.609 172.717C160.691 169.918 156.773 170.031 135.946 173.425C118.828 176.19 108.357 177.7 101.495 177.667C82.2976 177.573 71.4065 145.069 107.055 139.773C141.255 134.634 155.318 132.121 162.299 131.832C182.101 131.091 179.542 160.34 169.382 164.746C164.45 166.894 166.481 171.453 172.142 171.076C195.01 169.466 195.128 122.525 162.085 125.537C155.746 126.064 146.365 127.689 129.699 129.634ZM149.925 137.863C143.545 140.167 139.086 147.427 139.831 154.36C141.343 169.146 167.949 167.905 172.411 152.784C174.056 147.29 169.395 139.777 165.396 141.286C163.693 141.931 163.641 142.168 165.267 146.54C168.091 154.173 160.182 163.037 153.458 159.984C142.198 154.876 147.729 136.789 159.511 140.3C162.46 141.216 166.084 140.518 165.937 139.147C165.658 136.557 156.016 135.744 149.925 137.863Z' fill='white'/%3e%3c/g%3e%3c/svg%3e ");
+            background-repeat: no-repeat;
+            background-size: 233.24px;
+            animation: rotating 75s linear infinite;
+
+            @media screen and (max-width: $breakPoint768) {
+                display: none;
+            }
+        }
+    }
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 143.5%;
+        color: $white;
+
+        width: 100%;
+        max-width: 527px;
+
+        @media screen and (max-width: $breakPoint768) {
+            font-weight: 500;
+            font-size: 32px;
+            line-height: 39px;
+        }
+    }
+
+    button.btn {
+        margin-top: 94px;
+        white-space: nowrap;
+
+        @media screen and (max-width: $breakPoint768) {
+            position: absolute;
+            left: 50%;
+            bottom: 46.75px;
+            transform: translateX(-50%);
+        }
+    }
+
+    &__group {
+        position: relative;
+        display: flex;
+        gap: 30px;
+
+        @media screen and (max-width: $breakPoint1200) {
+            flex-wrap: wrap;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+
+            top: -64px;
+            right: -167px;
+
+            width: 125px;
+            height: 125px;
+
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='125' height='125' viewBox='0 0 125 125' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M73.3951 32.142C66.5617 28.5587 65.3117 29.309 48.1451 46.6424C32.0617 62.809 31.1452 64.142 34.4785 66.3087C40.4785 70.3087 43.0617 68.8088 61.4784 50.5588C76.4784 35.6421 77.3951 34.2254 73.3951 32.142Z' fill='white'/%3e%3cpath d='M91.5618 89.3925C86.9785 82.3092 86.8952 82.559 62.0619 84.2258C43.7286 85.4758 39.2286 86.9758 41.2286 90.8925C43.4786 95.1425 44.3118 95.3092 67.7284 94.6425C89.8952 94.0592 94.3952 93.7258 91.5618 89.3925Z' fill='white'/%3e%3c/svg%3e ");
+            background-repeat: no-repeat;
+            background-size: 125px;
+            animation: flying 3s alternate infinite;
+
+            @media screen and (max-width: $breakPoint768) {
+                width: 62px;
+                height: 62px;
+                background-size: 62px;
+
+                top: -54px;
+                right: -16px;
+                animation: none;
+            }
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+
+            bottom: -120.94px;
+            left: -153px;
+
+            width: 179.99px;
+            height: 179.99px;
+
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='252' height='230' viewBox='0 0 252 230' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cg clip-path='url(%23clip0_1130_571)'%3e%3cpath d='M137.602 177.069C138.434 176.82 140.699 172.465 143.476 165.782C152.932 142.909 154.099 144.158 152.721 142.293C151.245 140.297 150.723 141.13 143.933 155.573C136.658 171.065 134.631 177.885 137.602 177.069Z' fill='white'/%3e%3cpath d='M168.087 157.257C168.681 157.346 168.835 156.949 169.255 154.77C169.859 151.52 168.44 147.897 166.995 148.965C165.833 149.865 166.763 157.059 168.087 157.257Z' fill='white'/%3e%3cpath d='M179.684 155.306C184.841 171.074 187.032 176.238 189.032 177.075C190.654 177.785 190.636 176.661 188.959 172.58C187.494 169.113 185.161 162.551 183.038 155.996C181.298 150.62 180.718 149.505 179.378 148.627C177.498 147.458 177.586 148.896 179.684 155.306Z' fill='white'/%3e%3cpath d='M115.932 160.997C116.737 160.767 121.736 155.001 124.566 151.081C125.246 150.132 127.183 147.806 128.842 145.93C132.095 142.307 132.208 142.02 131.101 140.523C130.053 139.104 130.105 139.065 124.958 145.511C115.988 156.731 113.032 161.8 115.932 160.997Z' fill='white'/%3e%3cpath d='M166.439 171.678C166.782 168.296 167.919 166.481 166.482 164.537C164.171 161.411 163.864 161.435 162.865 167.942C161.011 179.996 161.07 190.188 163.012 190.947C164.895 191.626 164.359 184.142 166.439 171.678Z' fill='white'/%3e%3cpath d='M90.3836 80.7668C87.2267 80.0131 84.5221 79.9812 83.5765 80.6802C82.2631 81.6511 83.0726 83.5712 85.1262 84.2061C98.7314 88.4887 115.54 90.5656 115.734 88.0255C115.922 85.5311 113.778 84.7191 102.122 82.8544C96.9929 82.0151 91.7142 81.0831 90.3836 80.7668Z' fill='white'/%3e%3cpath d='M96.3962 133.029C99.6512 131.882 106.524 128.102 122.165 121.619C125.277 120.334 125.329 120.295 125.496 118.872C125.621 117.723 124.887 116.234 123.982 115.888C123.232 115.589 101.602 124.794 94.4944 128.423C91.7533 129.881 92.6695 134.362 96.3962 133.029Z' fill='white'/%3e%3cpath d='M92.5278 60.8616C100.663 67.1968 117.278 77.4196 119.22 77.2437C120.566 77.142 119.731 74.1439 118.015 72.9756L111.583 68.6711C101.692 62.0493 88.7697 54.4592 88.1655 54.9058C86.9503 55.8446 88.135 57.4468 92.5278 60.8616Z' fill='white'/%3e%3cpath d='M86.8314 109.593C87.9233 109.477 90.9887 109.282 99.5742 109.192C103.455 109.167 110.961 108.33 111.592 107.864C112.853 106.932 105.851 106.583 92.6253 106.935C89.7632 107.02 87.0323 107.007 86.5366 106.886C84.201 106.419 84.7916 109.801 86.8314 109.593Z' fill='white'/%3e%3c/g%3e%3cdefs%3e%3cclipPath id='clip0_1130_571'%3e%3crect width='179.988' height='179.988' fill='white' transform='translate(106.989 251.727) rotate(-126.471)'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e ");
+            background-repeat: no-repeat;
+            background-size: 179.99px;
+
+            @media screen and (max-width: $breakPoint768) {
+                display: none;
+            }
+        }
+
+        &-item {
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+                linear-gradient(180deg, #352144 0%, #8f21e6 100%);
+            box-shadow: -29.1832px 82.6856px 35.0198px rgba(0, 0, 0, 0.01),
+                -16.5371px 46.6931px 29.1832px rgba(0, 0, 0, 0.05), -6.80941px 20.4282px 22.3738px rgba(0, 0, 0, 0.09),
+                -1.94554px 4.86386px 11.6733px rgba(0, 0, 0, 0.1), 0px 0px 0px rgba(0, 0, 0, 0.1);
+            border-radius: 19.4554px;
+            padding: 30px 36.72px 37.89px 31px;
+            overflow: hidden;
+            width: 352px;
+            transition: 0.7s;
+
+            @media screen and (max-width: $breakPoint768) {
+                width: 100%;
+            }
+
+            &:hover {
+                transform: rotateY(20deg) rotateX(10deg);
+
+                img {
+                    transform: rotateY(-20deg) rotateX(10deg);
+                }
+            }
+
+            &-title {
+                font-family: "Inter";
+                font-style: normal;
+                font-weight: 500;
+                font-size: 32px;
+                line-height: 39px;
+                color: $white;
+                width: 232px;
+                transition: 0.7s;
+            }
+
+            &-image {
+                display: flex;
+                justify-content: flex-end;
+                width: 100%;
+                margin-top: 20.89px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    justify-content: flex-start;
+                    margin-top: 19.34px;
+                }
+
+                @media screen and (max-width: $breakPoint576) {
+                    justify-content: flex-end;
+                }
+
+                img {
+                    width: 197.05px;
+                    height: 265.96px;
+                    object-fit: scale-down;
+                    transition: 0.7s;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        width: 193.17px;
+                        height: 246.17px;
+                    }
+                }
+            }
+
+            &-price {
+                margin-top: 12.04px;
+                font-family: "Inter";
+                font-style: normal;
+                font-weight: 800;
+                font-size: 32px;
+                line-height: 39px;
+                color: $white;
+
+                @media screen and (max-width: $breakPoint768) {
+                    margin-top: 11.15px;
+                }
+            }
+
+            &-deadlines {
+                font-family: "Inter";
+                font-style: normal;
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 24px;
+                color: $white;
+            }
+        }
+    }
+}

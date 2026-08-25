@@ -1,0 +1,375 @@
+@media screen and (min-width: $breakPoint768) {
+    .rev-fade,
+    .rev-slideup,
+    .rev-slideleft,
+    .rev-slideright,
+    .rev-slidedown,
+    .rev-zoomin,
+    .rev-zoomout,
+    .rev-rotateleft,
+    .rev-rotateright {
+        transition: all 600ms;
+    }
+    .rev-fade {
+        opacity: 0;
+    }
+    .rev-fade.rev-within,
+    .rev-fade.rev-partially-above,
+    .rev-fade.rev-above {
+        opacity: 1;
+    }
+    .rev-slideup {
+        transform: translate(0, 100px);
+        opacity: 0;
+    }
+    .rev-slideup.rev-within,
+    .rev-slideup.rev-partially-above,
+    .rev-slideup.rev-above {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+    .rev-slideleft {
+        transform: translate(100px, 0);
+        opacity: 0;
+    }
+    .rev-slideleft.rev-within,
+    .rev-slideleft.rev-partially-above,
+    .rev-slideleft.rev-above {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+    .rev-slideright {
+        transform: translate(-100px, 0);
+        opacity: 0;
+    }
+    .rev-slideright.rev-within,
+    .rev-slideright.rev-partially-above,
+    .rev-slideright.rev-above {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+    .rev-slidedown {
+        transform: translate(0, -100px);
+        opacity: 0;
+    }
+    .rev-slidedown.rev-within,
+    .rev-slidedown.rev-partially-above,
+    .rev-slidedown.rev-above {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+    .rev-zoomin {
+        transform: scale(0.75);
+        opacity: 0;
+    }
+    .rev-zoomin.rev-within,
+    .rev-zoomin.rev-partially-above,
+    .rev-zoomin.rev-above {
+        transform: scale(1);
+        opacity: 1;
+    }
+    .rev-zoomout {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+    .rev-zoomout.rev-within,
+    .rev-zoomout.rev-partially-above,
+    .rev-zoomout.rev-above {
+        transform: scale(1);
+        opacity: 1;
+    }
+    .rev-rotateleft {
+        transform: rotate(20deg);
+        opacity: 0;
+    }
+    .rev-rotateleft.rev-within,
+    .rev-rotateleft.rev-partially-above,
+    .rev-rotateleft.rev-above {
+        transform: rotate(0);
+        opacity: 1;
+    }
+    .rev-rotateright {
+        transform: rotate(-20deg);
+        opacity: 0;
+    }
+    .rev-rotateright.rev-within,
+    .rev-rotateright.rev-partially-above,
+    .rev-rotateright.rev-above {
+        transform: rotate(0);
+        opacity: 1;
+    }
+    .rev-delay1 {
+        transition-delay: 100ms !important;
+    }
+    .rev-delay1.rev-below,
+    .rev-delay1.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay2 {
+        transition-delay: 200ms !important;
+    }
+    .rev-delay2.rev-below,
+    .rev-delay2.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay3 {
+        transition-delay: 300ms !important;
+    }
+    .rev-delay3.rev-below,
+    .rev-delay3.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay4 {
+        transition-delay: 400ms !important;
+    }
+    .rev-delay4.rev-below,
+    .rev-delay4.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay5 {
+        transition-delay: 500ms !important;
+    }
+    .rev-delay5.rev-below,
+    .rev-delay5.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay6 {
+        transition-delay: 600ms !important;
+    }
+    .rev-delay6.rev-below,
+    .rev-delay6.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay7 {
+        transition-delay: 700ms !important;
+    }
+    .rev-delay7.rev-below,
+    .rev-delay7.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay8 {
+        transition-delay: 800ms !important;
+    }
+    .rev-delay8.rev-below,
+    .rev-delay8.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay9 {
+        transition-delay: 900ms !important;
+    }
+    .rev-delay9.rev-below,
+    .rev-delay9.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay10 {
+        transition-delay: 1000ms !important;
+    }
+    .rev-delay10.rev-below,
+    .rev-delay10.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay11 {
+        transition-delay: 1100ms !important;
+    }
+    .rev-delay11.rev-below,
+    .rev-delay11.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay12 {
+        transition-delay: 1200ms !important;
+    }
+    .rev-delay12.rev-below,
+    .rev-delay12.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay13 {
+        transition-delay: 1300ms !important;
+    }
+    .rev-delay13.rev-below,
+    .rev-delay13.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay14 {
+        transition-delay: 1400ms !important;
+    }
+    .rev-delay14.rev-below,
+    .rev-delay14.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay15 {
+        transition-delay: 1500ms !important;
+    }
+    .rev-delay15.rev-below,
+    .rev-delay15.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay16 {
+        transition-delay: 1600ms !important;
+    }
+    .rev-delay16.rev-below,
+    .rev-delay16.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay17 {
+        transition-delay: 1700ms !important;
+    }
+    .rev-delay17.rev-below,
+    .rev-delay17.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay18 {
+        transition-delay: 1800ms !important;
+    }
+    .rev-delay18.rev-below,
+    .rev-delay18.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay19 {
+        transition-delay: 1900ms !important;
+    }
+    .rev-delay19.rev-below,
+    .rev-delay19.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay20 {
+        transition-delay: 2000ms !important;
+    }
+    .rev-delay20.rev-below,
+    .rev-delay20.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay21 {
+        transition-delay: 2100ms !important;
+    }
+    .rev-delay21.rev-below,
+    .rev-delay21.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay22 {
+        transition-delay: 2200ms !important;
+    }
+    .rev-delay22.rev-below,
+    .rev-delay22.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay23 {
+        transition-delay: 2300ms !important;
+    }
+    .rev-delay23.rev-below,
+    .rev-delay23.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay24 {
+        transition-delay: 2400ms !important;
+    }
+    .rev-delay24.rev-below,
+    .rev-delay24.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay25 {
+        transition-delay: 2500ms !important;
+    }
+    .rev-delay25.rev-below,
+    .rev-delay25.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay26 {
+        transition-delay: 2600ms !important;
+    }
+    .rev-delay26.rev-below,
+    .rev-delay26.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay27 {
+        transition-delay: 2700ms !important;
+    }
+    .rev-delay27.rev-below,
+    .rev-delay27.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay28 {
+        transition-delay: 2800ms !important;
+    }
+    .rev-delay28.rev-below,
+    .rev-delay28.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay29 {
+        transition-delay: 2900ms !important;
+    }
+    .rev-delay29.rev-below,
+    .rev-delay29.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-delay30 {
+        transition-delay: 3000ms !important;
+    }
+    .rev-delay30.rev-below,
+    .rev-delay30.rev-partially-below {
+        transition-delay: 0 !important;
+    }
+    .rev-speed1,
+    .rev-duration1 {
+        transition-duration: 100ms !important;
+    }
+    .rev-speed2,
+    .rev-duration2 {
+        transition-duration: 200ms !important;
+    }
+    .rev-speed3,
+    .rev-duration3 {
+        transition-duration: 300ms !important;
+    }
+    .rev-speed4,
+    .rev-duration4 {
+        transition-duration: 400ms !important;
+    }
+    .rev-speed5,
+    .rev-duration5 {
+        transition-duration: 500ms !important;
+    }
+    .rev-speed6,
+    .rev-duration6 {
+        transition-duration: 600ms !important;
+    }
+    .rev-speed7,
+    .rev-duration7 {
+        transition-duration: 700ms !important;
+    }
+    .rev-speed8,
+    .rev-duration8 {
+        transition-duration: 800ms !important;
+    }
+    .rev-speed9,
+    .rev-duration9 {
+        transition-duration: 900ms !important;
+    }
+    .rev-speed10,
+    .rev-duration10 {
+        transition-duration: 1000ms !important;
+    }
+    .rev-speed11,
+    .rev-duration11 {
+        transition-duration: 1100ms !important;
+    }
+
+    .rev-speed12,
+    .rev-duration12 {
+        transition-duration: 1200ms !important;
+    }
+
+    .rev-speed13,
+    .rev-duration13 {
+        transition-duration: 1300ms !important;
+    }
+
+    .rev-speed14,
+    .rev-duration14 {
+        transition-duration: 1400ms !important;
+    }
+
+    .rev-speed15,
+    .rev-duration15 {
+        transition-duration: 1500ms !important;
+    }
+}

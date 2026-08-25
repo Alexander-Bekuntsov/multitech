@@ -1,0 +1,33 @@
+/* Цвета */
+$primary: #215EE6;
+$white: #ffffff;
+$dark: #000000;
+$lightgray: #C8C8C8;
+$gray: #5C5C5C;
+
+/* Меню бургер */
+$burgerBreakpoint: 1363px;
+$burgerColor: $dark;
+$burgerActiveColor: $dark;
+
+/* Шрифты */
+$font-main: "Inter";
+$font-family: $font-main, "Segoe UI", "Roboto", "Helvetica Neue", "Noto Sans", "Liberation Sans", "Arial", "sans-serif";
+
+/* Container */
+$container-widht: 1494px;
+$container-padding: 0;
+
+/* Body */
+$bodyPadding: calc(93px + 32px);
+$transition: 0.2s all;
+
+/* Break Points */
+$breakPoint2000: 2000px;
+$breakPoint1400: 1400px;
+$breakPoint1200: 1200px;
+$breakPoint992: 990px;
+$breakPoint768: 768px;
+$breakPoint576: 576px;
+$breakPoint360: 360px;
+$breakPoint300: 300px;

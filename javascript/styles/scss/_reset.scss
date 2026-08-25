@@ -1,0 +1,34 @@
+html,
+body {
+    scroll-behavior: smooth;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    transition: 0;
+    box-sizing: border-box;
+}
+
+input,
+textarea,
+button {
+    outline: none;
+    border: 0;
+}
+
+img {
+    user-select: none;
+}
+
+button,
+select,
+input[type="checkbox"],
+input[type="radio"] {
+    cursor: pointer;
+}
+
+input::placeholder,
+textarea::placeholder {
+    user-select: none;
+}

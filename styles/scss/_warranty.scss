@@ -1,0 +1,345 @@
+.warranty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 7.81vw;
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 1.67vw;
+        line-height: 143.5%;
+        color: $dark;
+        max-width: 890px;
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    &__group {
+        display: flex;
+        justify-content: center;
+        gap: 1.04vw;
+        margin-top: 3.07vw;
+    }
+
+    .flex {
+        flex-wrap: wrap;
+        gap: 0.67vw;
+    }
+
+    &__item {
+        position: relative;
+        padding: 1vw;
+        box-shadow: 0px 2px 20px rgba(0, 0, 0, 0.05);
+        width: 18.75vw;
+        border-radius: 20px;
+        min-height: 13.91vw;
+
+        &.c-blue {
+            background: #9ebcff;
+        }
+
+        &.c-orange {
+            background: #ff7e62;
+        }
+
+        &.c-purple {
+            background: #d49eff;
+        }
+
+        &.item-max-width {
+            width: 38.25vw;
+            min-height: 14vw;
+
+            .warranty__item-text {
+                width: 24.06vw;
+            }
+
+            .warranty__item-image {
+                position: absolute;
+                top: 0.36vw;
+                right: 1.41vw;
+
+                img {
+                    width: 13.13vw;
+                    height: 13.13vw;
+                }
+            }
+        }
+
+        &.item-max-height {
+            width: 100% !important;
+            max-width: 18.75vw;
+            height: 100% !important;
+
+            background: $white;
+            box-shadow: 0px 2px 20px rgba(0, 0, 0, 0.07);
+            border-radius: 20px;
+
+            .warranty__item-text {
+                color: #202020;
+            }
+
+            .warranty__item-image {
+                margin-top: 2.19vw;
+
+                img {
+                    width: 100%;
+                    max-height: 381px;
+                    object-fit: scale-down;
+                    height: max-content;
+                }
+            }
+        }
+
+        &-text {
+            font-style: normal;
+            font-weight: 500;
+            font-size: 1.04vw;
+            line-height: 130%;
+            color: $white;
+        }
+
+        &-image {
+            &.stars {
+                position: absolute;
+                right: 1.3vw;
+                bottom: 0.21vw;
+
+                img {
+                    width: 7.45vw;
+                    height: 3.8vw;
+                }
+            }
+
+            &.space {
+                position: absolute;
+                right: 1.93vw;
+                bottom: 0.68vw;
+
+                img {
+                    width: 5.16vw;
+                    height: 4.01vw;
+                }
+            }
+
+            img {
+                object-fit: scale-down;
+            }
+        }
+
+        button,
+        .btn {
+            margin-top: 1.04vw;
+            font-size: 0.73vw;
+            padding: 0.83vw;
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint1400) {
+    .warranty {
+        .flex {
+            width: min-content;
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint992) {
+    .warranty {
+        &__title {
+            font-size: 3.23vw;
+        }
+
+        &__group {
+            gap: 2.02vw;
+            margin-top: 5.95vw;
+        }
+
+        .flex {
+            gap: 1.67vw;
+        }
+
+        &__item {
+            padding: 2vw;
+            width: 31.29vw;
+            min-height: 26.92vw;
+
+            &.item-max-width {
+                width: 65.6vw;
+                min-height: 26.92vw;
+
+                .warranty__item-text {
+                    width: 46.57vw;
+                }
+
+                .warranty__item-image {
+                    top: 0.71vw;
+                    right: -20px;
+
+                    img {
+                        width: 25.4vw;
+                        height: 25.4vw;
+                    }
+                }
+            }
+
+            &.item-max-height {
+                max-width: 36.29vw;
+                min-width: 26.29vw;
+            }
+
+            &-text {
+                font-size: 2.02vw;
+            }
+
+            &-image {
+                &.stars {
+                    right: 2.52vw;
+                    bottom: 0.4vw;
+
+                    img {
+                        width: 15.73vw;
+                        height: 10.38vw;
+                    }
+                }
+
+                &.space {
+                    position: absolute;
+                    right: 3.63vw;
+                    bottom: 1.31vw;
+
+                    img {
+                        width: 9.98vw;
+                        height: 7.76vw;
+                    }
+                }
+            }
+
+            button,
+            .btn {
+                margin-top: 2.02vw;
+                font-size: 1.61vw;
+                padding: 1.61vw;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint576) {
+    .warranty {
+        margin-top: 27.22vw;
+
+        &__title {
+            font-size: 6.11vw;
+            text-align: left;
+        }
+
+        .container {
+            padding: 0 16px;
+        }
+
+        &__group {
+            flex-direction: column;
+            gap: 5.56vw;
+            margin-top: 8.33vw;
+        }
+
+        .flex {
+            flex-direction: column;
+            gap: 5.56vw;
+        }
+
+        .mb-mobile {
+            margin-bottom: 80px;
+        }
+
+        .mb-space-mobile {
+            margin-bottom: 35px;
+        }
+
+        &__item {
+            padding: 8.33vw;
+            width: calc(100vw - (16px * 2));
+            min-height: 26.92vw;
+
+            &.item-max-width {
+                width: 100%;
+                min-height: 347px !important;
+
+                .warranty__item-text {
+                    width: 100%;
+                }
+
+                .warranty__item-image {
+                    display: flex;
+                    justify-content: flex-end;
+                    position: static;
+                    margin-bottom: -20px;
+
+                    img {
+                        width: 55.28vw;
+                        height: 55.28vw;
+                    }
+                }
+            }
+
+            &.item-max-height {
+                max-width: 100%;
+                min-width: 100%;
+                min-height: 290px;
+
+                .warranty__item-text {
+                    margin-bottom: 190px;
+                }
+
+                .warranty__item-image {
+                    position: absolute;
+                    bottom: 3.06vw;
+                    left: 21.39vw;
+                    right: auto;
+
+                    img {
+                        width: 53.61vw;
+                        height: 53.61vw;
+                    }
+                }
+            }
+
+            &-text {
+                font-size: 4.44vw;
+            }
+
+            &-image {
+                &.stars {
+                    right: 2.22vw !important;
+                    bottom: 3.33vw !important;
+
+                    img {
+                        width: 43.33vw !important;
+                        height: 28.89vw !important;
+                    }
+                }
+
+                &.space {
+                    right: 11.67vw !important;
+                    bottom: 6.94vw !important;
+
+                    img {
+                        width: 13.06vw !important;
+                        height: 11.11vw !important;
+                    }
+                }
+            }
+
+            button,
+            .btn {
+                margin-top: 11.11vw;
+                font-size: 3.89vw;
+                padding: 4.44vw;
+            }
+        }
+    }
+}

@@ -1,0 +1,187 @@
+.reviews {
+    padding: 70px 35px 103.54px 35px;
+
+    @media screen and (max-width: $breakPoint768) {
+        padding: 45px 16px 35.46px 16px;
+    }
+
+    .container {
+        position: relative;
+    }
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 64px;
+        line-height: 143.5%;
+        color: $dark;
+
+        @media screen and (max-width: $breakPoint768) {
+            font-weight: 500;
+            font-size: 32px;
+            line-height: 39px;
+        }
+    }
+
+    &__slider {
+        position: relative;
+        margin-top: 33px;
+        z-index: 20;
+        overflow: hidden;
+
+        @media screen and (max-width: $breakPoint768) {
+            overflow: visible;
+        }
+
+        &-item {
+            padding-left: 57px;
+
+            @media screen and (max-width: $breakPoint768) {
+                padding-right: 60px;
+                padding-left: 0;
+            }
+
+            &-content {
+                display: flex;
+                gap: 38px;
+
+                @media screen and (max-width: $breakPoint1400) {
+                    flex-direction: column;
+                }
+
+                @media screen and (max-width: $breakPoint768) {
+                    gap: 29px;
+                    flex-direction: column-reverse;
+                }
+            }
+
+            &-image {
+                border: 1px solid #000000;
+                width: max-content;
+
+                img {
+                    width: 680px;
+                    height: 387.46px;
+                    object-fit: cover;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        width: 323px;
+                        height: 176px;
+                    }
+                }
+            }
+
+            &-text {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 24px;
+                line-height: 29px;
+                color: $dark;
+
+                width: 100%;
+                max-width: 670px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-size: 20px;
+                    line-height: 24px;
+                }
+            }
+
+            &-author {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 24px;
+                color: $dark;
+                opacity: 0.7;
+                margin-top: 15px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-size: 16px;
+                    line-height: 19px;
+                    margin-top: 12px;
+                }
+            }
+        }
+
+        &-arrows,
+        .slick-arrow {
+            display: flex;
+            gap: 92.67px;
+
+            @media screen and (max-width: $breakPoint1400) {
+                margin-top: 35px;
+                gap: 60px;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                justify-content: center;
+                gap: 92.67px;
+                margin-top: 26.29px;
+            }
+
+            &-item {
+                position: absolute;
+                bottom: 58.92px;
+                height: 45.13779830932617px;
+                width: 39.25px;
+
+                background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='50' height='45' viewBox='0 0 50 45' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill-rule='evenodd' clip-rule='evenodd' d='M8.0654 21.166L23.1403 5.01801L21.2745 3L2.9999 22.576L21.1918 42.25L23.0661 40.242L8.0594 24.013L48.1317 24.121L48.1377 21.274L8.0654 21.166Z' fill='%23B7B7B7' stroke='black' stroke-width='3'/%3e%3c/svg%3e ");
+                background-repeat: no-repeat;
+                background-position: center center;
+                background-size: 39.25px;
+                cursor: pointer;
+                transition: 0.3s;
+                z-index: 40;
+
+                @media screen and (max-width: $breakPoint1200) {
+                    display: none;
+                }
+
+                @media screen and (max-width: $breakPoint768) {
+                    display: block;
+                    bottom: -63.25px !important;
+                }
+
+                &.left {
+                    left: 780px;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        left: calc(50% - 39.25px - 19.25px);
+                        transform: translateX(-50%);
+                    }
+                }
+
+                &.right {
+                    transform: rotate(180deg);
+                    left: calc(780px + 92.67px + 39.25px);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        left: calc(50% + 19.25px);
+                        transform: rotate(180deg) translateX(-50%);
+                    }
+                }
+            }
+        }
+    }
+
+    &__particles {
+        position: absolute;
+
+        top: 5px;
+        left: 35px;
+
+        width: 1464px;
+        height: 676px;
+
+        background-image: url(/images/photos/index_new/reviews-particles.svg);
+        background-repeat: no-repeat;
+        background-size: 1464px;
+
+        transition: 0.1s;
+        pointer-events: none;
+        z-index: -1;
+        animation: flying 5s alternate infinite;
+    }
+}

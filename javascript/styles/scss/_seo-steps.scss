@@ -1,0 +1,54 @@
+.seo-steps {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 7.81vw 0 6.3vw 0;
+    overflow: hidden;
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 1.67vw;
+        line-height: 143.5%;
+        text-align: center;
+        width: 44.69vw;
+    }
+
+    &__image {
+        display: flex;
+        justify-content: center;
+
+        width: 100vw;
+        margin-top: 4.11vw;
+
+        img {
+            width: 74.90vw;
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint576) {
+    .seo-steps {
+        padding: 20.51vw 16px 0 16px;
+    
+        &__title {
+            font-size: 6.11vw;
+            line-height: 143.5%;
+            width: 100%;
+            text-align: left;
+        }
+    
+        &__image {
+            margin-top: 6.94vw;
+            width: 80vw;
+            height: 171.11vw;
+            margin-left: -20px;
+            @include background('/images/photos/seo/goal/steps-mobile.svg');
+
+            img {
+                display: none;
+            }
+        }
+    }
+}

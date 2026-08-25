@@ -1,0 +1,35 @@
+<svg width="597" height="245" viewBox="0 0 597 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="12" y="3" width="180" height="242" rx="12" fill="#EBEEF2"/>
+<path d="M12 143H192V233C192 239.627 186.627 245 180 245H24C17.3726 245 12 239.627 12 233V143Z" fill="#5364FF"/>
+<path d="M78 26.3378C88.8 25.5378 85.5 18.8378 91.5 23.8377C92.1667 25.1711 97.9 29.5378 101.5 26.3378C106 22.3378 108.578 21.0718 109.5 23.8377C112 31.3378 119.167 23.3377 121.5 23.8377" stroke="#BBC3CE" stroke-linecap="round"/>
+<path d="M24 154.338C29.1862 153.954 30 147.359 37.5 155.679C45 164 55 145.5 67.5 149.5" stroke="white" stroke-linecap="round"/>
+<circle cx="34" cy="25" r="10" fill="#BBC3CE"/>
+<rect x="24" y="48" width="156" height="81" rx="4" fill="#BBC3CE"/>
+<rect x="156" y="20" width="24" height="10" rx="5" fill="#BBC3CE"/>
+<circle cx="103" cy="155" r="6" fill="white"/>
+<path d="M114 154.5C139.129 158.119 150.5 148 180 154.5" stroke="white" stroke-linecap="round"/>
+<circle cx="103" cy="175" r="6" fill="white"/>
+<path d="M114 174.234C139.129 177.853 150.5 167.734 180 174.234" stroke="white" stroke-linecap="round"/>
+<circle cx="103" cy="195" r="6" fill="white"/>
+<path d="M114 194.234C139.129 197.853 150.5 187.734 180 194.234" stroke="white" stroke-linecap="round"/>
+<rect y="135" width="200" height="8" rx="4" fill="black"/>
+<rect x="97" y="210" width="59" height="18" rx="9" fill="white"/>
+<path d="M108 219.204C120.945 222.775 126.803 212.79 142 219.204" stroke="black" stroke-linecap="round"/>
+<rect x="212" y="3" width="180" height="242" rx="12" fill="#EBEEF2"/>
+<path d="M251.557 23.4392C262.824 28.2655 255.498 18.4926 266.423 23.5575" stroke="#BBC3CE" stroke-linecap="round"/>
+<path d="M274.016 23.4392C285.282 28.2655 277.957 18.4926 288.881 23.5575" stroke="#BBC3CE" stroke-linecap="round"/>
+<path d="M296.016 23.4392C307.282 28.2655 299.957 18.4926 310.881 23.5575" stroke="#BBC3CE" stroke-linecap="round"/>
+<path d="M318.016 23.4392C329.282 28.2655 321.957 18.4926 332.881 23.5575" stroke="#BBC3CE" stroke-linecap="round"/>
+<path d="M340.016 23.4392C351.282 28.2655 343.957 18.4926 354.881 23.5575" stroke="#BBC3CE" stroke-linecap="round"/>
+<path d="M362.016 23.4392C373.282 28.2655 365.957 18.4926 376.881 23.5575" stroke="#BBC3CE" stroke-linecap="round"/>
+<circle cx="234" cy="25" r="10" fill="#BBC3CE"/>
+<rect x="224" y="48" width="156" height="81" rx="4" fill="#BBC3CE"/>
+<rect x="224" y="137" width="72" height="92" rx="4" fill="#BBC3CE"/>
+<rect x="308" y="137" width="72" height="92" rx="4" fill="#BBC3CE"/>
+<circle cx="234.5" cy="122.5" r="1.5" fill="#899BB5"/>
+<circle cx="239.5" cy="122.5" r="1.5" fill="#899BB5"/>
+<circle cx="244.5" cy="122.5" r="1.5" fill="#899BB5"/>
+<rect x="417" width="180" height="242" rx="12" fill="#EBEEF2"/>
+<rect x="429" y="16" width="53" height="210" rx="4" fill="#BBC3CE"/>
+<rect x="497" y="16" width="88" height="210" rx="4" fill="#BBC3CE"/>
+</svg>

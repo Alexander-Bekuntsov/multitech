@@ -1,0 +1,171 @@
+.seo-faq {
+    position: relative;
+    margin-top: 7.81vw;
+    overflow: hidden;
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 1.67vw;
+        line-height: 143.5%;
+        text-align: center;
+        color: $dark;
+    }
+
+    &__image {
+        position: absolute;
+        width: 10.21vw;
+        height: 9.79vw;
+
+        top: -6vw;
+        right: 14vw;
+
+        @include background("/images/photos/seo/faq/faq.svg");
+    }
+
+    &__accordion {
+        width: 100%;
+        max-width: 1139px;
+        margin: 2.71vw auto 0 auto;
+
+        &-item {
+            border-bottom: 1px solid #00000038;
+
+            &.active {
+                padding: 1.82vw 0;
+
+                .seo-faq__accordion-item-title {
+                    padding: 0;
+
+                    &::after {
+                        transform: translateY(-50%) rotate(-180deg);
+                    }
+                }
+
+                .seo-faq__accordion-item-text {
+                    display: block;
+                }
+            }
+
+            &-title {
+                position: relative;
+                font-style: normal;
+                font-weight: 500;
+                font-size: 1.25vw;
+                line-height: 130%;
+                color: $dark;
+                width: 100%;
+                padding: 1.82vw 0;
+                cursor: pointer;
+
+                &::after {
+                    content: "";
+                    position: absolute;
+
+                    right: 0;
+                    top: 50%;
+                    transform: translateY(-50%);
+
+                    width: 1.56vw;
+                    height: 1.56vw;
+                    @include background("/images/icons/seo/faq/accordion-icon.svg");
+                    transition: 0.3s;
+                }
+            }
+
+            &-text {
+                display: none;
+                margin-top: 1.04vw;
+                font-style: normal;
+                font-weight: 400;
+                font-size: 0.83vw;
+                line-height: 130%;
+                width: 35.21vw;
+
+                animation-name: fadeIn;
+                animation-duration: 1.2s;
+                animation-fill-mode: both;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint992) {
+    .seo-faq {
+        margin-top: 15.12vw;
+
+        &__title {
+            font-size: 3.23vw;
+        }
+
+        &__image {
+            display: none;
+        }
+
+        &__accordion {
+            margin-top: 5.22vw;
+
+            &-item {
+                &.active {
+                    padding: 3.51vw 0;
+                }
+
+                &-title {
+                    font-size: 2.41vw;
+                    padding: 3.51vw 0;
+
+                    &::after {
+                        width: 3.01vw;
+                        height: 3.01vw;
+                        transition: 0.5s;
+                    }
+                }
+
+                &-text {
+                    margin-top: 2.01vw;
+                    font-size: 1.6vw;
+                    width: 100%;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint576) {
+    .seo-faq {
+        margin-top: 20.51vw !important;
+
+        &__title {
+            font-size: 5.64vw;
+        }
+
+        &__accordion {
+            margin-top: 7.69vw;
+
+            &-item {
+                &.active {
+                    padding: 5.13vw 0;
+                }
+
+                &-title {
+                    font-size: 4.62vw;
+                    padding: 5.13vw 0;
+                    width: 58.46vw;
+
+                    &::after {
+                        width: 7.69vw;
+                        height: 7.69vw;
+                        left: auto;
+                        right: -32vw;
+                    }
+                }
+
+                &-text {
+                    margin-top: 5.13vw;
+                    font-size: 4.10vw;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,11 @@
+<svg width="71" height="50" viewBox="0 0 71 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 4C3 1.79086 4.79086 0 7 0H64C66.2091 0 68 1.79086 68 4V46C68 48.2091 66.2091 50 64 50H7C4.79086 50 3 48.2091 3 46V4Z" fill="#215EE6"/>
+<circle cx="67.5" cy="8.5" r="3.5" fill="white"/>
+<circle cx="67.5" cy="19.5" r="3.5" fill="white"/>
+<circle cx="67.5" cy="30.5" r="3.5" fill="white"/>
+<circle cx="67.5" cy="41.5" r="3.5" fill="white"/>
+<circle cx="3.5" cy="8.5" r="3.5" fill="white"/>
+<circle cx="3.5" cy="19.5" r="3.5" fill="white"/>
+<circle cx="3.5" cy="30.5" r="3.5" fill="white"/>
+<circle cx="3.5" cy="41.5" r="3.5" fill="white"/>
+</svg>

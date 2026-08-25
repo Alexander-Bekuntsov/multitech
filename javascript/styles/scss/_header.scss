@@ -1,0 +1,226 @@
+.header {
+    display: flex;
+    position: absolute;
+    top: 32px;
+    left: 0;
+
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    transition: 0.3s;
+    z-index: 999;
+
+    @media screen and (max-width: $container-widht) {
+        top: 16px;
+        padding: 0 32px;
+    }
+
+    @media screen and (max-width: $burgerBreakpoint) {
+        position: fixed;
+    }
+
+    &.burger-active {
+        .header__container {
+            &_links {
+                transform: none;
+                opacity: 1;
+                visibility: visible;
+
+                a {
+                    transform: none;
+                }
+            }
+        }
+
+        .header__container_burger_bar {
+            background-color: $burgerActiveColor;
+        }
+
+        .header__container_burger_con .top {
+            transform: translateY(3px) rotateZ(15deg);
+        }
+
+        .header__container_burger_con .bottom {
+            transform: translateY(-3px) rotateZ(-15deg);
+        }
+    }
+
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        max-width: 1400px;
+        width: 100%;
+        padding: 21px 32px;
+
+        border: 1px solid #b6b6b6;
+        border-radius: 16px;
+        background-color: $white;
+
+        @media screen and (max-width: $breakPoint576) {
+            padding: 16px;
+        }
+
+        .flex {
+            gap: 66px;
+            align-items: center;
+
+            @media screen and (max-width: $burgerBreakpoint) {
+                gap: 32px;
+            }
+        }
+
+        &_logo {
+            width: 198px;
+            height: 29px;
+            z-index: 999;
+
+            @media screen and (max-width: $breakPoint576) {
+                width: 165px;
+                height: 24px;
+            }
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: scale-down;
+                user-select: none;
+                pointer-events: none;
+            }
+        }
+
+        &_links {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+            a,
+            span,
+            div {
+                position: relative;
+                font-family: "Druk";
+                color: $dark;
+                transition: $transition;
+                text-decoration: none;
+                text-transform: uppercase;
+                font-weight: 500;
+                font-size: 14px;
+                line-height: 17px;
+                cursor: pointer;
+
+                &:hover {
+                    color: $primary;
+                }
+
+                @media screen and (max-width: $burgerBreakpoint) {
+                    display: block;
+                    font-size: 22px;
+                    transition: 1s;
+
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.204);
+                    padding-bottom: 25px;
+                    transform: scale(00.3);
+                }
+
+                span {
+                    position: absolute;
+                    right: -6px;
+                    top: -4px;
+
+                    font-weight: 500;
+                    font-size: 8px;
+                    line-height: 10px;
+                    color: $dark;
+
+                    @media screen and (max-width: $burgerBreakpoint) {
+                        display: none;
+                    }
+                }
+            }
+
+            @media screen and (max-width: $burgerBreakpoint) {
+                position: fixed;
+                display: flex;
+
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+
+                top: 0;
+                left: 0;
+                width: 100vw;
+                height: 100vh;
+
+                background-color: $white;
+                gap: 25px;
+                transition: 0.4s;
+
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+            }
+        }
+
+        &_buttons {
+            @media screen and (max-width: $breakPoint768) {
+                position: absolute;
+                left: -32px;
+                bottom: -62px;
+            }
+
+            button {
+                margin-left: 66px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    width: calc(100vw - 32px - 32px);
+                }
+            }
+        }
+
+        &_burger {
+            display: none;
+            width: 32px;
+            text-align: center;
+            height: auto;
+            position: relative;
+
+            @media screen and (max-width: $burgerBreakpoint) {
+                display: inline-block;
+            }
+        }
+
+        &_burger_con {
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        &_burger_bar {
+            display: block;
+            height: 2px;
+            width: 32px;
+            background-color: $burgerColor;
+            margin: 4px auto;
+
+            -webkit-transition: all 0.7s ease;
+            -moz-transition: all 0.7s ease;
+            -ms-transition: all 0.7s ease;
+            -o-transition: all 0.7s ease;
+            transition: all 0.7s ease;
+        }
+
+        &_burger_con {
+            width: auto;
+            margin: 0 auto;
+            -webkit-transition: all 0.7s ease;
+            -moz-transition: all 0.7s ease;
+            -ms-transition: all 0.7s ease;
+            -o-transition: all 0.7s ease;
+            transition: all 0.7s ease;
+        }
+
+        .middle {
+            margin: 0 auto;
+        }
+    }
+}

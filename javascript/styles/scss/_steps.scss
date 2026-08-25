@@ -1,0 +1,223 @@
+.steps {
+    padding: 70px 0 79px 0;
+
+    @media screen and (max-width: $breakPoint576) {
+        font-size: 32px;
+        line-height: 39px;
+        padding: 82px 0 52px 0;
+    }
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 64px;
+        line-height: 78px;
+        text-transform: uppercase;
+        color: $dark;
+
+        @media screen and (max-width: $breakPoint576) {
+            font-size: 32px;
+            line-height: 39px;
+            margin-top: 40px;
+        }
+    }
+
+    &__group {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: -39px;
+
+        @media screen and (max-width: $container-widht) {
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        @media screen and (max-width: $breakPoint576) {
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        &-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+
+            border: 2px solid #eaeaea;
+            background-color: $white;
+            border-radius: 999px;
+
+            @media screen and (max-width: $container-widht) {
+                width: 503px !important;
+                height: 503px !important;
+                margin: 0 !important;
+                transform: none !important;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                justify-content: flex-start;
+                padding-top: 48px;
+                width: 328px !important;
+                height: 328px !important;
+            }
+
+            &:hover {
+                .steps__group-item-title {
+                    color: $primary;
+                }
+
+                .steps__group-item-number {
+                    transform: translateY(-5px);
+                }
+            }
+
+            &:nth-child(1n) {
+                width: 503px;
+                height: 503px;
+                margin-top: 103px;
+            }
+
+            &:nth-child(2n) {
+                width: 419px;
+                height: 419px;
+                margin-top: 210px;
+            }
+
+            &:nth-child(3n) {
+                width: 572px;
+                height: 572px;
+                margin: 0;
+                transform: scale(01.01) translateX(-12px) translateY(20px);
+            }
+
+            &:nth-child(4n) {
+                width: 503px;
+                height: 503px;
+                margin: -73px -18px 0 0;
+            }
+
+            &:nth-child(5n) {
+                width: 525px;
+                height: 525px;
+                margin: -82px 50px 0 16px;
+            }
+
+            &:nth-child(6n) {
+                width: 525px;
+                height: 525px;
+                margin: 0;
+                transform: translateX(calc(#{$container-widht} / 2 - 525px / 2)) translateY(-70px);
+            }
+
+            &-number {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                width: 71px;
+                height: 50px;
+
+                font-family: "Druk";
+                font-style: normal;
+                font-weight: 500;
+                font-size: 24px;
+                line-height: 130%;
+                color: $white;
+
+                background-image: url(/images/photos/services/number.svg);
+                background-repeat: no-repeat;
+                background-position: center center;
+                transition: 0.6s;
+
+                @media screen and (max-width: $breakPoint576) {
+                    width: 56.8px;
+                    height: 40px;
+                    font-size: 20px;
+                    line-height: 130%;
+                    background-size: 56.8px;
+                }
+            }
+
+            &-title {
+                font-family: "Druk";
+                font-style: normal;
+                font-weight: 500;
+                font-size: 32px;
+                line-height: 39px;
+                margin-top: 23px;
+                transition: 0.5s;
+                color: $dark;
+
+                @media screen and (max-width: $breakPoint576) {
+                    font-size: 24px;
+                    line-height: 29px;
+                }
+            }
+
+            &-about {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 130%;
+                text-align: center;
+                margin-top: 16px;
+                width: 401px;
+                color: $dark;
+
+                @media screen and (max-width: $breakPoint576) {
+                    width: 246px;
+                    font-weight: 400;
+                    font-size: 14px;
+                    color: $dark;
+                }
+            }
+        }
+    }
+
+    &__down {
+        position: absolute;
+        left: 213px;
+        bottom: 0;
+        height: 303px;
+        animation: flying 3s alternate infinite;
+
+        @media screen and (max-width: $container-widht) {
+            left: calc(50% - 310px / 2);
+            transform: translate(-50%, 0);
+            height: 160px;
+            bottom: -180px;
+        }
+
+        @media screen and (max-width: $breakPoint576) {
+            bottom: -160px;
+        }
+
+        button {
+            position: sticky;
+            top: 30px;
+            background-color: $white;
+            transform: rotate(-6.65deg);
+            transition: 0.2s;
+
+            &:active {
+                transform: scale(0.9) rotate(-6.65deg);
+            }
+
+            @media screen and (max-width: $container-widht) {
+                transform: scale(0.7) rotate(0);
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                position: static;
+                transform: scale(0.5);
+
+                &:active {
+                    transform: scale(0.6) rotate(0);
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,240 @@
+.create {
+    position: relative;
+    background: #215ee6;
+    overflow: hidden;
+
+    * {
+        &::selection {
+            background: #326ff3;
+        }
+    }
+
+    &__title {
+        position: relative;
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 48px;
+        line-height: 150%;
+        color: $white;
+
+        width: 100%;
+        max-width: 647px;
+        margin-top: 70px;
+
+        @media screen and (max-width: $container-widht) {
+            max-width: 100%;
+        }
+
+        @media screen and (max-width: $breakPoint768) {
+            font-size: 32px;
+            line-height: 39px;
+            padding: 22.5px 1px 0 1px;
+            margin: 0;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+
+            top: 7.14px;
+            right: 236.17px;
+
+            height: 66.57377536633975px;
+            width: 67.82595735664681px;
+
+            background-image: url(/images/icons/index_new/medal.svg);
+            background-repeat: no-repeat;
+
+            @media screen and (max-width: $breakPoint768) {
+                right: -15.57px;
+                top: 0;
+            }
+        }
+    }
+
+    &__group {
+        display: flex;
+        justify-content: space-between;
+
+        @media screen and (max-width: $container-widht) {
+            flex-direction: column;
+            justify-content: none;
+        }
+    }
+
+    &__advantages {
+        display: flex;
+        flex-wrap: wrap;
+        width: 720px;
+
+        @media screen and (max-width: $container-widht) {
+            width: 100%;
+            padding: 0 12px 0 43px;
+        }
+
+        &-item {
+            position: relative;
+            width: 320px;
+
+            @media screen and (max-width: $breakPoint768) {
+                margin-top: 31px;
+            }
+
+            &:nth-child(odd) {
+                margin-right: 2px;
+            }
+
+            &-number {
+                position: absolute;
+                top: 8px;
+                left: -35px;
+
+                font-family: "Druk";
+                font-style: normal;
+                font-weight: 500;
+                font-size: 100px;
+                line-height: 143.5%;
+                opacity: 0.3;
+                -webkit-text-stroke: 1px $white;
+                color: #00000000;
+
+                min-width: 208px;
+                height: 143px;
+                user-select: none;
+            }
+
+            &-title {
+                font-family: "Inter";
+                font-style: normal;
+                font-weight: 700;
+                font-size: 28px;
+                line-height: 143.5%;
+                color: $white;
+                margin-top: 82px;
+            }
+
+            &-about {
+                font-family: "Inter";
+                font-style: normal;
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 143.5%;
+                color: $white;
+                margin-top: 5px;
+            }
+        }
+    }
+
+    &__awards {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 135px;
+
+        @media screen and (max-width: $breakPoint768) {
+            margin-top: 100px;
+        }
+        
+        &::after {
+            content: "";
+            position: absolute;
+
+            bottom: 55px;
+            right: 162.15px;
+
+            width: 179.48px;
+            height: 179.48px;
+
+            background-image: url(/images/icons/index_new/cup.svg);
+            background-repeat: no-repeat;
+            animation: flying 3s alternate infinite;
+            z-index: 20;
+
+            @media screen and (max-width: $breakPoint576) {
+                width: 101.04px;
+                height: 101.04px;
+                background-size: 101.04px;
+                bottom: 0;
+                right: -5.01px;
+            }
+        }
+
+        &-title {
+            position: relative;
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 30px;
+            line-height: 150%;
+            opacity: 0.8;
+            color: $white;
+
+            @media screen and (max-width: $breakPoint768) {
+                font-size: 30px;
+                line-height: 150%;
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+
+                top: -90px;
+                left: -64px;
+
+                width: 111.29px;
+                height: 111.29px;
+
+                background-image: url(/images/icons/index_new/crown.svg);
+                background-repeat: no-repeat;
+
+                @media screen and (max-width: $breakPoint576) {
+                    top: -47px;
+                    left: auto;
+                    right: -47.9px;
+                    transform: rotate(60.8deg);
+                }
+            }
+        }
+
+        &-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            max-width: 722px;
+
+            @media screen and (max-width: $breakPoint768) {
+                flex-wrap: wrap;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                max-width: 314.8px;
+                justify-content: center;
+                gap: 6px;
+            }
+
+            &-item {
+                img {
+                    @media screen and (max-width: $breakPoint576) {
+                        height: 57.28px;
+                    }
+                }
+            }
+        }
+    }
+
+    &__particles {
+        position: absolute;
+
+        top: 193px;
+        left: 0;
+        transform: translateX(-50%);
+
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        pointer-events: none;
+    }
+}

@@ -1,0 +1,326 @@
+.seo-cases {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 7.81vw;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        max-width: 72.45vw;
+    }
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 1.67vw;
+        line-height: 143.5%;
+        text-align: center;
+        color: $dark;
+    }
+
+    &__image {
+        position: absolute;
+        width: 12.6vw;
+        height: 8.07vw;
+
+        top: -6vw;
+        left: -0.83vw;
+
+        @include background("/images/photos/seo/cases/people.svg");
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        gap: 2.08vw;
+        margin-top: 2.6vw;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1.82vw 0 3.7vw 0;
+        width: 72.45vw;
+        background: $white;
+        box-shadow: 0px 2.8px 28px rgba(0, 0, 0, 0.07);
+        border-radius: 28px;
+        gap: 40px;
+
+        &-title {
+            font-style: normal;
+            font-weight: 600;
+            font-size: 1.46vw;
+            line-height: 143.5%;
+            color: $dark;
+            width: 22.66vw;
+        }
+
+        &-about {
+            margin-top: 0.42vw;
+            font-style: normal;
+            font-weight: 400;
+            font-size: 1.15vw;
+            line-height: 143.5%;
+            color: #858585;
+        }
+
+        ul,
+        ol {
+            display: flex;
+            flex-direction: column;
+            gap: 0.68vw;
+
+            margin-top: 0.73vw;
+            width: 14.95vw;
+
+            font-style: normal;
+            font-weight: 400;
+            font-size: 1.15vw;
+            line-height: 143.5%;
+
+            li {
+                position: relative;
+                list-style: none;
+                width: 14.95vw;
+                padding-left: 1vw;
+
+                &:before {
+                    content: "";
+                    position: absolute;
+                    left: -0.01vw;
+                    top: 0.6vw;
+
+                    width: 0.57vw;
+                    height: 0.57vw;
+
+                    border-radius: 100%;
+                    background-color: $dark;
+                    margin-right: 0.36vw;
+                    transform: translateY(-2px);
+                }
+            }
+        }
+
+        &-image {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.73vw;
+            width: 42.97vw;
+
+            &.ml {
+                img {
+                    transform: translateX(1.93vw);
+                }
+            }
+
+            img {
+                max-width: 34.48vw;
+                height: max-content;
+                object-fit: scale-down;
+            }
+        }
+
+        &-browsers {
+            display: flex;
+            flex-direction: column;
+
+            div {
+                display: flex;
+                align-items: center;
+                gap: 0.73vw;
+
+                font-style: normal;
+                font-weight: 500;
+                font-size: 0.89vw;
+                line-height: 130%;
+                color: $dark;
+
+                &::before {
+                    content: "";
+                    display: inline-block;
+
+                    width: 0.7vw;
+                    height: 0.7vw;
+                    border-radius: 100%;
+                }
+
+                &.c-primary::before {
+                    background-color: $primary;
+                }
+
+                &.c-danger::before {
+                    background-color: #f60f0e;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint992) {
+    .seo-cases {
+        margin-top: 15.12vw;
+
+        &__title {
+            font-size: 3.23vw;
+        }
+
+        &__image {
+            display: none;
+        }
+
+        &__group {
+            display: flex;
+            flex-direction: column;
+            gap: 4.03vw;
+            margin-top: 5.04vw;
+        }
+
+        &__item {
+            flex-direction: column;
+            padding: 3.53vw 0;
+            width: calc(100vw - (16px * 2));
+
+            &-title {
+                font-size: 2.82vw;
+                width: 100%;
+            }
+
+            &-about {
+                margin-top: 0.81vw;
+                width: 100%;
+                font-size: 2.22vw;
+            }
+
+            ul,
+            ol {
+                gap: 1.31vw;
+                margin-top: 1.41vw;
+                width: 100%;
+                font-size: 2.22vw;
+
+                li {
+                    width: 100%;
+                    padding-left: 1.6vw;
+
+                    &:before {
+                        top: 1.3vw;
+
+                        width: 1.11vw;
+                        height: 1.11vw;
+                        margin-right: 0.71vw;
+                    }
+                }
+            }
+
+            &-image {
+                &.ml {
+                    img {
+                        transform: translateX(-0.2vw);
+                    }
+                }
+
+                img {
+                    width: 50vw;
+                    height: max-content;
+                    max-width: 50vw;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: $breakPoint576) {
+    .seo-cases {
+        margin-top: 20.51vw;
+
+        &__title {
+            font-size: 5.64vw;
+            text-align: left;
+            width: calc(100vw - (16px * 2));
+            padding: 0 16px;
+        }
+
+        &__image {
+            display: block;
+            left: auto;
+            top: -10vw;
+            right: -4vw;
+
+            width: 32.82vw;
+            height: 20.77vw;
+            background-size: 32.82vw;
+
+            transform: rotateY(180deg);
+        }
+
+        &__group {
+            gap: 6.41vw;
+            margin-top: 7.69vw;
+        }
+
+        &__item {
+            flex-direction: column-reverse;
+            padding: 5.13vw;
+
+            &-title {
+                font-size: 5.64vw;
+            }
+
+            &-about {
+                margin-top: 3.85vw;
+                font-size: 5.13vw;
+            }
+
+            ul,
+            ol {
+                gap: 2.56vw;
+                margin-top: 2.56vw;
+                font-size: 4.1vw;
+
+                li {
+                    padding-left: 4vw;
+
+                    &:before {
+                        transform: translateY(1px);
+                        width: 2.82vw;
+                        height: 2.82vw;
+                        margin-right: 1.79vw;
+                    }
+                }
+            }
+
+            &-image {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 0;
+                margin-top: -10px;
+                width: 100%;
+
+                img {
+                    width: 100vw !important;
+                    min-width: 100%;
+                }
+            }
+
+            &-browsers {
+                margin-top: 2.56vw;
+
+                div {
+                    gap: 1.28vw;
+                    font-size: 4.1vw;
+
+                    &::before {
+                        width: 2.82vw;
+                        height: 2.82vw;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,6 @@
+@mixin background($Url, $Size: 100%) {
+    background-image: url($Url);
+    background-repeat: no-repeat;
+    background-size: $Size;
+    background-position: center center;
+}

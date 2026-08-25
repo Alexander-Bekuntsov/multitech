@@ -1,0 +1,182 @@
+.new-portfolio {
+    margin: 70px 0 145px 0;
+    overflow: hidden;
+
+    @media screen and (max-width: $breakPoint768) {
+        margin: 40px 0 0 0;
+    }
+
+    .container {
+        position: relative;
+
+        &::after {
+            content: "";
+            position: absolute;
+
+            top: 288.76px;
+            right: 161.96px;
+
+            height: 150.99999979806887px;
+            width: 289.99999942019775px;
+
+            background-image: url(/images/icons/index_new/ticket.svg);
+            background-repeat: no-repeat;
+            background-size: 289.99999942019775px;
+            animation: flying 3s alternate infinite;
+
+            @media screen and (max-width: $breakPoint1400) {
+                display: none;
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                display: block;
+                height: 65.18631735550515px;
+                width: 126.87184880640142px;
+
+                top: 70px;
+                right: 28.47px;
+
+                background-size: 126.87184880640142px;
+                background-position: center center;
+            }
+        }
+    }
+
+    &__title {
+        font-family: "Druk";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 64px;
+        line-height: 143.5%;
+        color: $dark;
+
+        width: 100%;
+        text-align: right;
+
+        @media screen and (max-width: $breakPoint768) {
+            font-weight: 500;
+            font-size: 32px;
+            line-height: 39px;
+            text-align: left;
+        }
+    }
+
+    &__group {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        gap: 50px;
+
+        @media screen and (max-width: $breakPoint1400) {
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        @media screen and (max-width: $breakPoint768) {
+            margin-top: 80px;
+        }
+
+        &-item {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 25px;
+
+            @media screen and (max-width: $breakPoint1400) {
+                margin: 0 !important;
+            }
+
+            &:nth-child(1n) {
+                margin-top: 0;
+            }
+
+            &:nth-child(2n) {
+                margin-top: 290px;
+            }
+
+            &:nth-child(3n) {
+                margin-top: 575px;
+            }
+
+            &-title {
+                font-family: "Druk";
+                font-style: normal;
+                font-weight: 500;
+                font-size: 50px;
+                line-height: 143.5%;
+                color: $dark;
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-weight: 500;
+                    font-size: 30px;
+                    line-height: 143.5%;
+                    text-align: center;
+                    width: 100%;
+                }
+            }
+
+            &-image {
+                img {
+                    width: 100%;
+                    max-width: 348px;
+                    height: auto;
+                    object-fit: contain;
+                }
+            }
+        }
+    }
+
+    &__down {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        height: 303px;
+        animation: flying 3s alternate infinite;
+
+        @media screen and (max-width: $container-widht) {
+            height: 160px;
+        }
+
+        @media screen and (max-width: $breakPoint768) {
+            position: static;
+            margin-top: 27px;
+        }
+
+        button {
+            position: sticky;
+            top: 30px;
+            background-color: $white;
+            transform: rotate(-6.65deg);
+            transition: 0.2s;
+
+            &:active {
+                transform: scale(0.9) rotate(-6.65deg);
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                transform: scale(0.7) rotate(-6.65deg);
+                transform-origin: left top;
+            }
+        }
+    }
+
+    &__particles {
+        position: absolute;
+
+        top: 144px;
+        left: 59px;
+
+        width: 1470px;
+        height: 1553px;
+
+        background-image: url(/images/photos/index_new/portfolio-particles.svg);
+        background-repeat: no-repeat;
+        background-size: 1470px;
+
+        transition: 0.1s;
+        pointer-events: none;
+        z-index: -1;
+        animation: flying 5s alternate infinite;
+    }
+}

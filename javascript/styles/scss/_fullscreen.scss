@@ -1,0 +1,1676 @@
+.js-grandient {
+    transition: background 0.2s;
+    background: radial-gradient(103.67% 312.59% at 100% -2.67%, #ffc200 0%, #dc1b7f 37.66%, #215ee6 100%);
+}
+
+.fullscreen {
+    position: relative;
+
+    &__portfolio {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        min-height: 100vh;
+
+        &-title {
+            font-family: "Druk";
+            text-transform: uppercase;
+            font-weight: 500;
+            font-size: 96px;
+            color: $dark;
+
+            @media screen and (max-width: $container-widht) {
+                width: 100%;
+                text-align: center;
+            }
+
+            @media screen and (max-width: $breakPoint992) {
+                font-size: 10vw;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                text-align: start;
+                padding: 0 16px;
+                font-size: 32px;
+                line-height: 39px;
+                width: 328px;
+            }
+        }
+
+        &-logo {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            margin-top: 29px;
+
+            @media screen and (max-width: $breakPoint576) {
+                margin-top: 31px;
+                padding-bottom: 150px;
+            }
+
+            img {
+                width: 218px;
+                height: 142px;
+
+                @media screen and (max-width: $breakPoint576) {
+                    width: 115px;
+                    height: 75px;
+                }
+            }
+        }
+
+        &-down {
+            display: flex;
+            align-items: flex-end;
+            height: 200px;
+            background-color: $white;
+            cursor: default;
+            margin-top: 47px;
+
+            @media screen and (max-width: $breakPoint992) {
+                height: 120px;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                position: absolute;
+                bottom: 48px;
+            }
+
+            &:active {
+                img {
+                    filter: invert(0.2);
+                }
+            }
+
+            img,
+            svg {
+                width: 310px;
+                height: 100px;
+                cursor: pointer;
+                transition: 0.2s;
+
+                @media screen and (max-width: $breakPoint992) {
+                    width: 260px;
+                }
+
+                @media screen and (max-width: $breakPoint576) {
+                    width: 196px;
+                    height: 59px;
+                }
+            }
+        }
+    }
+
+    &__services {
+        position: relative;
+        min-height: 100vh;
+
+        &-container {
+            max-width: 1400px;
+            height: 100%;
+        }
+
+        &-about {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+
+            margin-top: 309px;
+            color: $dark;
+            z-index: 200;
+
+            @media screen and (max-width: $breakPoint1200) {
+                flex-direction: column-reverse;
+                gap: 40px;
+                margin-top: 180px;
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                margin-top: 238px;
+            }
+
+            * {
+                font-family: "Druk";
+                font-weight: 500;
+                font-size: 32px;
+                line-height: 150%;
+            }
+
+            h2 {
+                width: 100%;
+                max-width: 936px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-size: 18px;
+                    line-height: 150%;
+                }
+            }
+        }
+
+        &-ticket {
+            margin: 20px 40px 0 0;
+
+            img {
+                width: 290px;
+                height: 101px;
+                transition: 0.2s;
+
+                &:hover {
+                    transform: scale(01.1);
+                }
+
+                @media screen and (max-width: $breakPoint768) {
+                    width: 184px;
+                    height: 64px;
+                }
+            }
+        }
+
+        &-circle {
+            position: absolute;
+            bottom: 120px;
+            left: 50%;
+            transform: translate(-50%, 0);
+            pointer-events: none;
+
+            @media screen and (max-width: 1500px) {
+                bottom: -116px;
+            }
+
+            img {
+                width: 492px;
+                height: 489px;
+                animation: rotating 48s linear infinite;
+
+                @media screen and (max-width: $breakPoint768) {
+                    width: 303.85px;
+                    height: 302px;
+                }
+            }
+        }
+    }
+
+    &__seo {
+        position: relative;
+        padding: 11.3vw 0 7.86vw 0;
+
+        .container {
+            max-width: 1400px;
+        }
+
+        &-title {
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 2.5vw;
+            line-height: 150%;
+            color: $dark;
+        }
+
+        &-about {
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 1.67vw;
+            line-height: 150%;
+            color: $dark;
+            max-width: 961px;
+        }
+
+        .flex {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        &-ticket {
+            img {
+                width: 15.1vw;
+                height: max-content;
+                transition: 0.2s;
+
+                &:hover {
+                    transform: scale(01.1);
+                }
+            }
+        }
+
+        &-circle {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            margin-top: 6.88vw;
+
+            img {
+                width: 25.26vw;
+                height: max-content;
+                animation: rotating 100s linear infinite;
+            }
+        }
+    }
+
+    @media screen and (max-width: $breakPoint992) {
+        &__seo {
+            display: flex;
+            padding: 18.55vw 0 3.43vw 0;
+
+            &-title {
+                font-size: 7vw;
+            }
+
+            &-about {
+                font-size: 3.6vw;
+            }
+
+            .flex {
+                flex-direction: column-reverse;
+            }
+
+            &-ticket {
+                display: none;
+            }
+        }
+    }
+
+    @media screen and (max-width: $breakPoint576) {
+        &__seo {
+            padding: 47.18vw 0 8.72vw 0;
+
+            &-title {
+                font-size: 8.21vw;
+                margin-top: calc(9.23vw + 16.41vw);
+            }
+
+            &-ticket {
+                display: block;
+                position: absolute;
+                top: 47.18vw;
+                left: 16px;
+
+                img {
+                    width: 47.18vw;
+                    height: 16.41vw;
+                }
+            }
+
+            &-about {
+                font-size: 4.62vw;
+            }
+
+            &-circle {
+                img {
+                    width: 77.44vw;
+                    height: 77.44vw;
+                }
+            }
+        }
+    }
+
+    &__about {
+        overflow: hidden;
+
+        .container {
+            position: relative;
+            display: flex;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            z-index: 200;
+        }
+
+        &-title {
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 64px;
+            line-height: 78px;
+            color: $dark;
+
+            @media screen and (max-width: $breakPoint768) {
+                font-weight: 500;
+                font-size: 24px;
+                line-height: 29px;
+            }
+        }
+
+        &-particles {
+            position: absolute;
+
+            width: 1424px;
+            height: 869px;
+
+            background-image: url(/images/photos/services/particles.svg);
+            background-repeat: no-repeat;
+            background-position: center center;
+        }
+    }
+
+    &__multitech {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 69px 50px 50px 50px;
+        min-height: 100vh;
+        overflow: hidden;
+
+        @media screen and (max-width: $container-widht) {
+            padding: 40px 16px 24px 16px;
+        }
+
+        &-content {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border: 1px solid #b6b6b6;
+            border-radius: 32px;
+            width: 100%;
+            height: 100%;
+            max-height: calc(100vh - 40px - 24px);
+            overflow: hidden;
+
+            @media screen and (max-width: $breakPoint768) {
+                height: 100vh;
+            }
+        }
+
+        &-photo {
+            width: 100%;
+            height: 0;
+            padding-bottom: 100%;
+            object-fit: scale-down;
+
+            background-size: 70%;
+            background-image: url(/images/photos/main/start/boy_computer.svg);
+            background-repeat: no-repeat;
+            background-position: center center;
+
+            @media screen and (max-width: $breakPoint768) {
+                background-image: url(/images/photos/main/start/boy_mobile.png);
+                background-size: cover;
+            }
+        }
+
+        &-particles {
+            position: absolute;
+            left: 0;
+            top: 0;
+
+            width: 100%;
+            height: 100%;
+
+            background-image: url(/images/photos/main/start/particles.svg);
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: 100%;
+
+            @media screen and (max-width: $breakPoint768) {
+                background-size: 1000px;
+                background-repeat: repeat;
+            }
+        }
+    }
+
+    &__aboutUs {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 100vh;
+        max-height: 100vh;
+        padding: 0 50px;
+        background-color: #00000000;
+
+        @media screen and (max-width: $breakPoint576) {
+            padding: 0 16px;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 223px;
+            height: 100%;
+
+            @media screen and (max-width: $breakPoint1200) {
+                gap: 100px;
+            }
+
+            @media screen and (max-width: $breakPoint992) {
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                gap: 81px;
+            }
+        }
+
+        &-title {
+            position: relative;
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 64px;
+            line-height: 78px;
+            color: $white;
+
+            @media screen and (max-width: $breakPoint576) {
+                font-size: 40px;
+                line-height: 49px;
+            }
+
+            &-crown {
+                position: absolute;
+                left: -37px;
+                top: -72px;
+
+                width: 83.47px;
+                height: 90.93px;
+
+                background-image: url(/images/icons/main/about/crown.svg);
+                background-repeat: no-repeat;
+
+                @media screen and (max-width: $breakPoint576) {
+                    transform: scale(00.72);
+                }
+            }
+        }
+
+        &-text {
+            font-family: "Inter";
+            font-style: normal;
+            font-weight: 400;
+            font-size: 24px;
+            line-height: 130%;
+            margin-top: 32px;
+            width: 423px;
+            color: $white;
+
+            @media screen and (max-width: $breakPoint576) {
+                font-size: 18px;
+                line-height: 130%;
+                margin-top: 21px;
+                width: 100%;
+            }
+        }
+
+        &-math {
+            width: 100%;
+            max-width: 854px;
+            pointer-events: none;
+
+            img {
+                width: 100%;
+                height: max-content;
+            }
+        }
+    }
+
+    &__development {
+        display: flex;
+        align-items: center;
+        min-height: 900px;
+        overflow: hidden;
+
+        @media screen and (max-width: $breakPoint576) {
+            padding: 65px 16px 0 16px;
+            min-height: 100%;
+        }
+
+        .container {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            position: relative;
+            height: 900px;
+            max-width: 1600px;
+            padding-top: 147px;
+
+            @media screen and (max-width: 1500px) {
+                flex-direction: column-reverse;
+                align-items: center;
+                gap: 80px;
+                height: 100%;
+                padding: 0;
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                height: 100%;
+                padding: 0;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                gap: 22px;
+            }
+        }
+
+        &-images {
+            position: relative;
+            z-index: 10;
+
+            @media screen and (max-width: $breakPoint768) {
+                display: flex;
+                justify-content: center;
+                width: 100%;
+            }
+
+            img {
+                width: 706px;
+
+                @media screen and (max-width: $breakPoint1400) {
+                    width: 100%;
+                }
+
+                @media screen and (max-width: $breakPoint768) {
+                    width: 176px;
+                    height: 412px;
+                }
+
+                &:nth-child(1n) {
+                    display: block;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        display: none;
+                    }
+                }
+
+                &:nth-child(2n) {
+                    display: none;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        display: block;
+                    }
+                }
+            }
+        }
+
+        &-title {
+            position: relative;
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 64px;
+            line-height: 78px;
+            text-transform: uppercase;
+            color: $white;
+            z-index: 10;
+
+            @media screen and (max-width: $breakPoint768) {
+                font-size: 32px;
+                line-height: 39px;
+            }
+        }
+
+        &-about {
+            position: relative;
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 130%;
+            margin-top: 32px;
+            color: $white;
+            z-index: 10;
+            width: 524px;
+
+            @media screen and (max-width: $breakPoint768) {
+                font-family: "Inter";
+                font-style: normal;
+                font-weight: 400;
+                font-size: 18px;
+                line-height: 130%;
+                width: 278px;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                font-size: 18px;
+                line-height: 130%;
+            }
+
+            &-star {
+                position: absolute;
+                top: 50%;
+                right: -86px;
+                transform: translate(0, -50%);
+
+                width: 41px;
+                height: 41px;
+
+                background-image: url(/images/icons/main/development/star.svg);
+                background-repeat: no-repeat;
+
+                @media screen and (max-width: $breakPoint576) {
+                    right: -55px;
+                }
+            }
+        }
+
+        &-panels {
+            position: relative;
+            width: 584px;
+            height: 240px;
+            margin-top: 94px;
+            animation: flying 5s alternate infinite;
+            z-index: 10;
+
+            @media screen and (max-width: $breakPoint768) {
+                width: 100%;
+                height: max-content;
+                object-fit: scale-down;
+                margin-top: 29px;
+            }
+
+            img {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        &-particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 100%;
+
+            background-image: url(/images/photos/main/development/particles.svg);
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: 90%;
+
+            @media screen and (max-width: $breakPoint576) {
+                width: 293px;
+                height: 692px;
+
+                top: 20px;
+                left: 39px;
+
+                background-image: url(/images/photos/main/development/particles_mobile.svg);
+                background-size: 293px;
+            }
+        }
+
+        &-decoration {
+            &-item {
+                position: absolute;
+                background-repeat: no-repeat;
+                background-position: center center;
+                background-size: 100%;
+
+                @media screen and (max-width: 1500px) {
+                    display: none;
+                }
+
+                @media screen and (max-width: $breakPoint768) {
+                    display: block;
+                }
+
+                &.i1 {
+                    top: -33px;
+                    left: 180px;
+
+                    height: 145.8962860107422px;
+                    width: 248px;
+                    background-image: url(/images/icons/main/development/cloud.gif);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: auto;
+                        bottom: 339.64px;
+                        left: 24px;
+
+                        width: 123px;
+                        height: 72.36px;
+                        background-size: 123px;
+                    }
+                }
+
+                &.i2 {
+                    top: 147px;
+                    left: 90px;
+
+                    width: 97.3px;
+                    height: 90.02px;
+
+                    background-image: url(/images/icons/main/development/spiral1.gif);
+                    animation: rotating 40s alternate infinite;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: auto;
+                        left: auto;
+                        bottom: 356.24px;
+                        right: 51.52px;
+
+                        width: 51.48px;
+                        height: 54.76px;
+                        background-size: 51.48px;
+                    }
+                }
+
+                &.i3 {
+                    bottom: 108.99px;
+                    left: 556px;
+
+                    width: 108.13px;
+                    height: 115.01px;
+
+                    background-image: url(/images/icons/main/development/spiral2.gif);
+                    animation: rotating 40s alternate infinite;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: auto;
+                        bottom: 109.84px;
+                        left: 55px;
+
+                        width: 45.58px;
+                        height: 42.16px;
+                        background-size: 45.58px;
+                    }
+                }
+
+                &.i4 {
+                    top: 723px;
+                    right: 500px;
+
+                    height: 90.15px;
+                    width: 108.99px;
+                    background-image: url(/images/icons/main/development/prize.svg);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: auto;
+                        bottom: 41px;
+                        right: 30.71px;
+
+                        width: 65.29px;
+                        height: 54px;
+                        background-size: 65.29px;
+                    }
+                }
+
+                &.i5 {
+                    top: -8px;
+                    right: 20px;
+
+                    width: 233.53px;
+                    height: 211.56px;
+                    background-image: url(/images/icons/main/development/wavws.gif);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: -30px;
+                        right: 0;
+
+                        width: 86.47px;
+                        height: 68.8px;
+                        background-size: 86.47px;
+                    }
+                }
+
+                &.i6 {
+                    top: 33px;
+                    left: 660px;
+
+                    width: 108.5px;
+                    height: 164px;
+                    background-image: url(/images/icons/main/development/count.svg);
+
+                    @media screen and (max-width: $breakPoint1200) {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+
+    &__branding {
+        position: relative;
+        max-width: 100vw;
+        overflow: hidden;
+        min-height: 900px;
+
+        .container {
+            position: relative;
+            min-height: 900px;
+            padding: 88px 50px;
+
+            @media screen and (max-width: $breakPoint1200) {
+                padding: 44px 16px 160.73px 16px;
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                padding: 46px 16px 23px 16px;
+            }
+        }
+
+        &-title {
+            position: relative;
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 64px;
+            line-height: 78px;
+            text-transform: uppercase;
+            color: $white;
+
+            @media screen and (max-width: $breakPoint768) {
+                font-family: "Druk";
+                font-size: 32px;
+                line-height: 39px;
+            }
+
+            &-lines {
+                position: absolute;
+                left: 0;
+                bottom: -57px;
+                max-width: 584px;
+                width: 100%;
+                height: max-content;
+
+                img {
+                    width: 100%;
+                    height: max-content;
+                }
+            }
+        }
+
+        &-group {
+            display: flex;
+            justify-content: space-between;
+
+            @media screen and (max-width: $breakPoint768) {
+                flex-direction: column;
+                align-items: center;
+                justify-content: none;
+                margin-top: 80px;
+            }
+
+            &-people {
+                @media screen and (max-width: $breakPoint768) {
+                    margin-top: 18px;
+                }
+
+                img {
+                    width: 587px;
+                    height: auto;
+
+                    @media screen and (max-width: $breakPoint1400) {
+                        width: 282px;
+                        height: 275px;
+                    }
+
+                    @media screen and (max-width: $breakPoint768) {
+                        flex-direction: column;
+                    }
+
+                    &.people_dekstop {
+                        display: block;
+
+                        @media screen and (max-width: $breakPoint768) {
+                            display: none;
+                        }
+                    }
+
+                    &.people_mobile {
+                        display: none;
+
+                        @media screen and (max-width: $breakPoint768) {
+                            display: block;
+                        }
+                    }
+                }
+            }
+
+            .flex {
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+                max-width: 785px;
+            }
+
+            &-title {
+                font-style: normal;
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 39px;
+                text-align: center;
+                color: $white;
+                text-shadow: 0px 49px 20px rgba(0, 0, 0, 0.01), 0px 28px 17px rgba(0, 0, 0, 0.05),
+                    0px 12px 12px rgba(0, 0, 0, 0.09), 0px 3px 7px rgba(0, 0, 0, 0.1), 0px 0px 0px rgba(0, 0, 0, 0.1);
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-size: 24px;
+                    line-height: 29px;
+                }
+            }
+
+            &-cards {
+                display: flex;
+                gap: 25px;
+                margin-top: 65px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    flex-direction: column;
+                    gap: 20px;
+                    margin-top: 17px;
+                }
+
+                &-item {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+
+                    width: 245px;
+                    min-height: 296px;
+                    background: $white;
+                    box-shadow: 0px 146px 58px rgba(0, 0, 0, 0.01), 0px 82px 49px rgba(0, 0, 0, 0.05),
+                        0px 37px 37px rgba(0, 0, 0, 0.09), 0px 9px 20px rgba(0, 0, 0, 0.1),
+                        0px 0px 0px rgba(0, 0, 0, 0.1);
+                    border-radius: 15px;
+                    transition: 0.5s;
+                    cursor: default;
+
+                    &:hover {
+                        transform: rotateX(10deg) rotateY(10deg);
+                    }
+
+                    @media screen and (max-width: $breakPoint768) {
+                        width: calc(100vw - 32px);
+                    }
+
+                    &:nth-child(1n) {
+                        .fullscreen__branding-group-cards-item-image {
+                            margin-top: 25px;
+
+                            img {
+                                width: 105.86px;
+                                height: 89.87px;
+                            }
+                        }
+
+                        .fullscreen__branding-group-cards-item-title {
+                            margin-top: 2.74px;
+                        }
+
+                        .fullscreen__branding-group-cards-item-about {
+                            margin-top: 17.39px;
+                        }
+                    }
+
+                    &:nth-child(2n) {
+                        .fullscreen__branding-group-cards-item-image {
+                            margin-top: 15px;
+
+                            img {
+                                width: 119px;
+                                height: 99px;
+                            }
+                        }
+
+                        .fullscreen__branding-group-cards-item-title {
+                            margin-top: 18.07px;
+                        }
+
+                        .fullscreen__branding-group-cards-item-about {
+                            margin-top: 15.95px;
+                        }
+                    }
+
+                    &:nth-child(3n) {
+                        .fullscreen__branding-group-cards-item-image {
+                            margin-top: 15px;
+
+                            img {
+                                width: 110px;
+                                height: 90px;
+                                margin-right: -20px;
+                            }
+                        }
+
+                        .fullscreen__branding-group-cards-item-title {
+                            margin-top: 26.07px;
+                        }
+
+                        .fullscreen__branding-group-cards-item-about {
+                            margin-top: 16.94px;
+                        }
+                    }
+
+                    &-title {
+                        font-style: normal;
+                        font-weight: 500;
+                        font-size: 20px;
+                        line-height: 24px;
+                        text-align: center;
+                        color: #7821e6;
+                        text-shadow: 0px 49px 20px rgba(0, 0, 0, 0.01), 0px 28px 17px rgba(0, 0, 0, 0.05),
+                            0px 12px 12px rgba(0, 0, 0, 0.09), 0px 3px 7px rgba(0, 0, 0, 0.1),
+                            0px 0px 0px rgba(0, 0, 0, 0.1);
+                    }
+
+                    &-about {
+                        font-style: normal;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 19px;
+                        text-align: center;
+                        color: #8859c5;
+                        text-align: center;
+                        max-width: 207px;
+                        width: 100%;
+                    }
+                }
+            }
+        }
+
+        &-particles {
+            position: absolute;
+
+            top: 0;
+            right: 101px;
+
+            width: 1426px;
+            height: 763px;
+
+            background-image: url(/images/photos/main/branding/particles-white.svg);
+            background-repeat: no-repeat;
+            transition: 0.1s;
+            pointer-events: none;
+            filter: invert(0);
+
+            @media screen and (max-width: $container-widht) {
+                right: -400px;
+            }
+
+            @media screen and (max-width: $breakPoint992) {
+                right: -600px;
+            }
+        }
+
+        &-decoration {
+            pointer-events: none;
+
+            &-item {
+                position: absolute;
+                background-repeat: no-repeat;
+                background-position: center center;
+                background-size: 100%;
+
+                @media screen and (max-width: $breakPoint1200) {
+                    display: none;
+                }
+
+                @media screen and (max-width: $breakPoint768) {
+                    display: block;
+                }
+
+                &.i1 {
+                    top: 246px;
+                    left: 180px;
+
+                    width: 70.69px;
+                    height: 82.96px;
+                    background-image: url(/images/icons/main/branding/arrow.gif);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: 4.93px;
+                        left: 33.99px;
+
+                        width: 31.12px;
+                        height: 36.16px;
+                        background-size: 31.12px;
+                    }
+                }
+
+                &.i2 {
+                    top: -16.38px;
+                    left: 760px;
+
+                    width: 241.29px;
+                    height: 192.3px;
+
+                    background-image: url(/images/icons/main/branding/waves.gif);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: 106px;
+                        left: auto;
+                        right: 15.95px;
+
+                        width: 94.23px;
+                        height: 70.87px;
+                        background-size: 94.23px;
+                    }
+                }
+
+                &.i3 {
+                    top: -14px;
+                    right: 0;
+
+                    width: 233px;
+                    height: 436.41px;
+
+                    background-image: url(/images/icons/main/branding/line.svg);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        display: none;
+                    }
+                }
+
+                &.i4 {
+                    top: 649px;
+                    right: 100.66px;
+
+                    width: 221.34px;
+                    height: 221.34px;
+                    background-image: url(/images/icons/main/branding/social-network.gif);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: 535px;
+                        right: 11.06px;
+
+                        width: 79.94px;
+                        height: 79.94px;
+                        background-size: 79.94px;
+                        opacity: 0.5;
+                    }
+                }
+
+                &.i5 {
+                    bottom: 125px;
+                    left: 597px;
+
+                    width: 173.85px;
+                    height: 192.11px;
+                    background-image: url(/images/icons/main/branding/spiral.svg);
+
+                    @media screen and (max-width: $breakPoint1200) {
+                        bottom: auto;
+                        top: 466px;
+                        left: 133px;
+
+                        width: 71.15px;
+                        height: 70.98px;
+                        background-size: 71.15px;
+                    }
+                }
+            }
+        }
+    }
+
+    &__advertisement {
+        position: relative;
+        max-width: 100vw;
+        overflow: hidden;
+        min-height: 900px;
+
+        &::after {
+            content: "";
+            position: absolute;
+
+            bottom: -377px;
+            left: -39%;
+            width: 180vw;
+            height: 510px;
+
+            background-image: url(/images/photos/main/advertisement/cycle.svg);
+            background-repeat: no-repeat;
+            background-size: 100%;
+            pointer-events: none;
+
+            @media screen and (max-width: $breakPoint992) {
+                display: none;
+            }
+        }
+
+        .container {
+            position: relative;
+            min-height: 900px;
+            padding: 88px 50px;
+
+            @media screen and (max-width: $breakPoint1200) {
+                padding: 44px 16px 160.73px 16px;
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                padding: 46px 16px 23px 16px;
+            }
+        }
+
+        &-title {
+            position: relative;
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 64px;
+            line-height: 78px;
+            text-transform: uppercase;
+            color: $white;
+
+            @media screen and (max-width: $breakPoint768) {
+                font-family: "Druk";
+                font-size: 32px;
+                line-height: 39px;
+            }
+
+            &-lines {
+                position: absolute;
+                left: 0;
+                bottom: -57px;
+                max-width: 584px;
+                width: 100%;
+                height: max-content;
+
+                img {
+                    width: 100%;
+                    height: max-content;
+                }
+            }
+        }
+
+        &-people {
+            @media screen and (max-width: $breakPoint768) {
+                display: flex;
+                justify-content: center;
+                margin-top: 16px;
+            }
+
+            img {
+                width: 566px;
+                height: 629px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    width: 260px;
+                    height: 400px;
+                }
+
+                &.people_dekstop {
+                    display: block;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        display: none;
+                    }
+                }
+
+                &.people_mobile {
+                    display: none;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        display: block;
+                    }
+                }
+            }
+        }
+
+        &-group {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            margin-top: -50px;
+            z-index: 20;
+
+            @media screen and (max-width: $breakPoint1200) {
+                flex-direction: column-reverse;
+                margin-top: 70px;
+            }
+
+            &-title {
+                font-style: normal;
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 39px;
+                color: $white;
+                text-shadow: 0px 49px 20px rgba(0, 0, 0, 0.01), 0px 28px 17px rgba(0, 0, 0, 0.05),
+                    0px 12px 12px rgba(0, 0, 0, 0.09), 0px 3px 7px rgba(0, 0, 0, 0.1), 0px 0px 0px rgba(0, 0, 0, 0.1);
+                margin-left: 23px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-weight: 700;
+                    font-size: 24px;
+                    line-height: 29px;
+                    margin-left: 0;
+                }
+
+                @media screen and (max-width: $breakPoint576) {
+                    max-width: 328px;
+                    width: 100%;
+                }
+            }
+
+            &-about {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 24px;
+                line-height: 29px;
+                color: $white;
+                margin: 30px 0 0 30px;
+                width: 100%;
+                max-width: 537px;
+
+                @media screen and (max-width: $breakPoint768) {
+                    font-weight: 400;
+                    font-size: 20px;
+                    line-height: 24px;
+                    margin-top: 30px;
+                    margin-left: 0;
+                }
+
+                @media screen and (max-width: $breakPoint576) {
+                    max-width: 328px;
+                    width: 100%;
+                }
+            }
+
+            .flex {
+                flex-direction: column;
+            }
+        }
+
+        &-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 27px;
+
+            @media screen and (max-width: $breakPoint768) {
+                margin-top: 40px;
+            }
+
+            &-item {
+                position: relative;
+                background: $white;
+                box-shadow: 0px 123px 49px rgba(23, 5, 46, 0.01), 0px 69px 41px rgba(23, 5, 46, 0.05),
+                    0px 31px 31px rgba(23, 5, 46, 0.09), 0px 8px 17px rgba(23, 5, 46, 0.1),
+                    0px 0px 0px rgba(23, 5, 46, 0.1);
+                border-radius: 15px;
+                padding: 20px 29px 19px 29px;
+                cursor: pointer;
+
+                @media screen and (max-width: $breakPoint768) {
+                    padding: 23px 13px;
+                }
+
+                &::after {
+                    content: "";
+                    position: absolute;
+
+                    top: 25px;
+                    right: 21px;
+                    width: 32px;
+                    height: 32px;
+
+                    background-image: url(/images/icons/main/advertisement/accordion-arrow.svg);
+                    background-repeat: no-repeat;
+                    background-size: 100%;
+                    transition: 0.5s;
+                }
+
+                &.active {
+                    &::after {
+                        transform: rotate(-270deg);
+                    }
+
+                    .fullscreen__advertisement-accordion-item-title {
+                        margin-top: 13px;
+
+                        @media screen and (max-width: $breakPoint768) {
+                            margin-top: calc(35px - 23px);
+                        }
+                    }
+
+                    .fullscreen__advertisement-accordion-item-text {
+                        display: block;
+                    }
+                }
+
+                &-title {
+                    font-style: normal;
+                    font-weight: 500;
+                    font-size: 30px;
+                    line-height: 36px;
+                    color: #883ce8;
+                    width: 100%;
+                    text-shadow: 0px 49px 20px rgba(0, 0, 0, 0.01), 0px 28px 17px rgba(0, 0, 0, 0.05),
+                        0px 12px 12px rgba(0, 0, 0, 0.09), 0px 3px 7px rgba(0, 0, 0, 0.1),
+                        0px 0px 0px rgba(0, 0, 0, 0.1);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        font-weight: 500;
+                        font-size: 24px;
+                        line-height: 29px;
+                    }
+                }
+
+                &-text {
+                    display: none;
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 20px;
+                    line-height: 24px;
+                    color: #8859c4;
+                    margin: 26px 0 calc(61px - 19px) 0;
+                    cursor: default;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        margin: 15px 0 calc(35px - 23px) 0;
+                    }
+                }
+            }
+        }
+
+        &-particles {
+            position: absolute;
+
+            top: 0;
+            right: 101px;
+
+            width: 1426px;
+            height: 763px;
+
+            background-image: url(/images/photos/main/branding/particles-white.svg);
+            background-repeat: no-repeat;
+            transition: 0.1s;
+            pointer-events: none;
+
+            @media screen and (max-width: $container-widht) {
+                right: -400px;
+            }
+
+            @media screen and (max-width: $breakPoint992) {
+                right: -600px;
+            }
+
+            @media screen and (max-width: $breakPoint576) {
+                width: 276px;
+                height: 886px;
+
+                top: 46px;
+                left: 47px;
+
+                background-image: url(/images/photos/main/advertisement/particles_mobile.svg);
+                background-size: 276px;
+            }
+        }
+
+        &-decoration {
+            pointer-events: none;
+
+            &-item {
+                position: absolute;
+                background-repeat: no-repeat;
+                background-position: center center;
+                background-size: 100%;
+
+                @media screen and (max-width: $breakPoint1200) {
+                    display: none;
+                }
+
+                @media screen and (max-width: $breakPoint768) {
+                    display: block;
+                }
+
+                &.i1 {
+                    top: -10px;
+                    left: 524px;
+
+                    width: 119.04px;
+                    height: 139.71px;
+                    background-image: url(/images/icons/main/branding/arrow.gif);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: 2.93px;
+                        left: 34px;
+
+                        width: 31.11px;
+                        height: 28.02px;
+                        background-size: 31.11px;
+                    }
+                }
+
+                &.i2 {
+                    top: 0px;
+                    right: -58px;
+
+                    width: 772px;
+                    height: 339.48px;
+
+                    background-image: url(/images/icons/main/advertisement/line.svg);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        display: none;
+                    }
+                }
+
+                &.i3 {
+                    top: 630px;
+                    right: -65px;
+
+                    height: 197.92846784390665px;
+                    width: 185px;
+
+                    background-image: url(/images/icons/main/advertisement/icon.gif);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: auto;
+                        bottom: 298.76px;
+                        right: 22.38px;
+
+                        width: 92.62px;
+                        height: 97.79px;
+                        background-size: 92.62px;
+                    }
+                }
+
+                &.i4 {
+                    top: 691px;
+                    left: 250px;
+
+                    width: 241.6px;
+                    height: 286.44px;
+                    background-image: url(/images/icons/main/advertisement/star.gif);
+                    opacity: 0.1;
+
+                    @media screen and (max-width: $breakPoint768) {
+                        top: auto;
+                        bottom: -61.38px;
+                        right: -103.32px;
+
+                        height: 164.85383527162492px;
+                        width: 249.62933501875267px;
+                        background-size: 249.62933501875267px;
+                    }
+                }
+
+                &.i5 {
+                    bottom: 7px;
+                    left: 525px;
+
+                    width: 319px;
+                    height: 319px;
+                    background-image: url(/images/icons/main/advertisement/spiral.svg);
+
+                    @media screen and (max-width: $breakPoint768) {
+                        bottom: 78.48px;
+                        left: 25.74px;
+
+                        width: 84.78px;
+                        height: 102.97px;
+                        background-size: 102.97px;
+                        transform: scale(1.9);
+                    }
+                }
+            }
+        }
+    }
+
+    &__grandient {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+
+        &-title {
+            font-family: "Druk";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 128px;
+            line-height: 155px;
+
+            background: linear-gradient(90.87deg, #215ee6 -3.56%, #8f21e6 42.66%, #f5050e 110.21%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+
+            @media screen and (max-width: $breakPoint1200) {
+                font-size: 11vw;
+            }
+
+            @media screen and (max-width: $breakPoint768) {
+                font-size: 64px;
+                line-height: 120%;
+                text-align: center;
+            }
+
+            br {
+                display: none;
+
+                @media screen and (max-width: $breakPoint768) {
+                    display: block;
+                }
+            }
+        }
+    }
+
+    &__rotate {
+        position: absolute;
+        bottom: 60.1px;
+        left: 45px;
+
+        width: 152.27px;
+        height: 151.9px;
+
+        background-image: url(/images/photos/main/global/rotate.svg);
+        background-repeat: no-repeat;
+        animation: rotating 75s linear infinite;
+
+        &.dark {
+            background-image: url(/images/photos/main/global/rotate_dark.svg);
+        }
+
+        @media screen and (max-width: $breakPoint768) {
+            width: 91px;
+            height: 91px;
+
+            bottom: 63px;
+            left: 16px;
+            background-position: center;
+            background-size: 118%;
+        }
+    }
+}
